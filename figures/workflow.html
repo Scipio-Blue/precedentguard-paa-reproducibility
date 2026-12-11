@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrecedentGuard — Method overview</title>
+<style>
+  :root {
+    --ink: #233349;
+    --arrow: #465b72;
+    --search: #3c518d;
+    --decision: #724260;
+    --revision: #4c673e;
+    --choice: #796027;
+    --risk: #9b4861;
+    --benign: #276c67;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #eef2f5; }
+  figure { margin: 24px auto; width: min(1320px, calc(100% - 32px)); background: white; }
+  svg { display: block; width: 100%; height: auto; }
+  text { font-family: Arial, "Liberation Sans", sans-serif; fill: var(--ink); }
+  .panel-title { font-size: 26px; font-weight: 700; }
+  .label { font-size: 20px; font-weight: 700; }
+  .small { font-size: 18px; }
+  .compact { font-size: 17px; }
+  .math { font-size: 22px; font-style: italic; }
+  .sub { font-size: 17px; }
+  .middle { text-anchor: middle; }
+  .search { color: var(--search); }
+  .decision { color: var(--decision); }
+  .revision { color: var(--revision); }
+  .choice { color: var(--choice); }
+  .risk { color: var(--risk); }
+  .benign { color: var(--benign); }
+  .tint { fill: currentColor; }
+  .stroke { fill: none; stroke: currentColor; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+  .card { fill: #fff; stroke: currentColor; stroke-width: 2.8; }
+  .line, .branch, .return { fill: none; stroke: var(--arrow); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .line { marker-end: url(#arrow); }
+  .return { stroke: var(--decision); stroke-dasharray: 10 7; marker-end: url(#return-arrow); }
+  .track { fill: none; stroke: #9caab5; stroke-width: 2.4; stroke-linecap: round; }
+  @page { size: 180mm 93.81818mm; margin: 0; }
+  @media print {
+    html, body { width: 180mm; margin: 0; background: white; }
+    figure { width: 180mm; margin: 0; }
+    * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<figure data-figure>
+<svg viewBox="0 0 1320 688" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="workflow-title workflow-desc">
+  <title id="workflow-title">Contrastive memory retrieval and validated rule updates</title>
+  <desc id="workflow-desc">The input queries an approved case bank through lexical search, up to two expansion hops, and reranking. SAG2 returns risk precedents and benign counterexamples. The guard combines a weighted vote and a contrast between the strongest cases with base scores. A score above the threshold blocks the input. RSI fits and blends a candidate from adjudicated feedback. If the gains meet the requirements on both the latest and cumulative windows, the guard adopts the candidate. Otherwise it retains the current rule. A dashed edge carries the chosen rule into the next round.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="11" markerHeight="11"
+            refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10 2.7 5Z" fill="#465b72"/>
+    </marker>
+    <marker id="return-arrow" viewBox="0 0 10 10" markerWidth="11" markerHeight="11"
+            refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10 2.7 5Z" fill="#724260"/>
+    </marker>
+    <symbol id="case-card" viewBox="0 0 39 50">
+      <rect class="card" x="2" y="2" width="35" height="46" rx="6"/>
+      <rect class="tint" x="8" y="10" width="16" height="6" rx="3" opacity=".28"/>
+      <path class="stroke" d="M8 25H29M8 33H25M8 41H18" style="stroke-width:2.3"/>
+    </symbol>
+    <symbol id="check" viewBox="0 0 44 44">
+      <circle class="card" cx="22" cy="22" r="19"/>
+      <path class="stroke" d="m13 23 6 6 12-14" style="stroke-width:3.8"/>
+    </symbol>
+    <symbol id="sliders" viewBox="0 0 90 69">
+      <rect class="card" x="2" y="2" width="86" height="65" rx="10"/>
+      <path class="stroke" d="M13 18H76M13 35H76M13 52H76" style="stroke-width:2.6"/>
+      <circle class="tint" cx="31" cy="18" r="6"/>
+      <circle class="tint" cx="61" cy="35" r="6"/>
+      <circle class="tint" cx="43" cy="52" r="6"/>
+    </symbol>
+  </defs>
+
+  <rect x="10" y="12" width="646" height="308" rx="16" fill="#e9eff8" stroke="#9cabca" stroke-width="1.8"/>
+  <rect x="676" y="12" width="634" height="308" rx="16" fill="#f7eef4" stroke="#c4a5b7" stroke-width="1.8"/>
+  <rect x="10" y="372" width="915" height="304" rx="16" fill="#edf3e8" stroke="#9dad91" stroke-width="1.8"/>
+  <rect x="945" y="372" width="365" height="304" rx="16" fill="#f9f1df" stroke="#c5ad79" stroke-width="1.8"/>
+
+  <g id="connections" aria-hidden="true">
+    <!-- Shared input, three retrieval stages, and two polarity streams. -->
+    <path class="line" d="M139 184H179"/>
+    <path class="line" d="M218 116V144"/>
+    <path class="line" d="M258 184H289"/>
+    <path class="line" d="M361 184H393"/>
+    <path class="branch" d="M466 184H485M485 135V234"/>
+    <circle cx="485" cy="184" r="4.4" fill="#465b72"/>
+    <path class="line" d="M485 135H506"/>
+    <path class="line" d="M485 234H506"/>
+    <path class="branch" d="M642 135H665V234H642"/>
+    <circle cx="665" cy="185" r="4.4" fill="#465b72"/>
+    <path class="line" d="M665 185H710"/>
+    <path class="line" d="M62 225H35V293H710"/>
+
+    <!-- The guard combines independent scores and contrastive evidence. -->
+    <path class="line" d="M899 184H946"/>
+    <path class="line" d="M927 293H961V239"/>
+    <path class="line" d="M1071 184H1103"/>
+    <path class="branch" d="M1182 184H1198M1198 132V232"/>
+    <circle cx="1198" cy="184" r="4.4" fill="#465b72"/>
+    <path class="line" d="M1198 132H1220"/>
+    <path class="line" d="M1198 232H1220"/>
+
+    <!-- Feedback fitting and two separate validation checks. -->
+    <path class="line" d="M166 532H200"/>
+    <path class="line" d="M336 532H373"/>
+    <path class="branch" d="M533 532H562M562 475V594"/>
+    <circle cx="562" cy="532" r="4.4" fill="#465b72"/>
+    <path class="line" d="M562 475H591"/>
+    <path class="line" d="M562 594H591"/>
+    <path class="line" d="M877 475H944L991 517"/>
+    <path class="line" d="M877 594H944L991 545"/>
+    <path class="branch" d="M1059 531H1070M1070 473V594"/>
+    <circle cx="1070" cy="531" r="4.4" fill="#465b72"/>
+    <path class="line" d="M1070 473H1093"/>
+    <path class="line" d="M1070 594H1093"/>
+    <path class="branch" d="M1209 473H1221V594H1209"/>
+    <circle cx="1221" cy="531" r="4.4" fill="#465b72"/>
+    <path class="line" d="M1221 531H1238"/>
+    <path class="return" d="M1292 531H1300V348H1028V239"/>
+  </g>
+
+  <g id="panel-retrieval" class="search">
+    <text x="28" y="50" class="panel-title tint">(a) SAG2 retrieval</text>
+    <g id="current-input">
+      <rect x="49" y="137" width="90" height="90" rx="13" fill="#fff" stroke="#596da1" stroke-width="2.5"/>
+      <path class="stroke" d="M68 155H100L117 172V211H68ZM100 155V172H117M77 182H106M77 193H106M77 204H99"/>
+      <text x="95" y="259" class="label middle">Input <tspan font-style="italic">x</tspan></text>
+    </g>
+    <g id="approved-bank">
+      <rect x="183" y="76" width="294" height="40" rx="9" fill="#f8faff" stroke="#a5b3cd" stroke-width="1.8"/>
+      <path class="stroke" d="M197 87H218V102H197ZM202 83H223V98" style="stroke-width:2.2"/>
+      <text x="234" y="103" class="small">Approved case bank</text>
+    </g>
+    <g id="lexical-seeds">
+      <rect class="card" x="181" y="144" width="77" height="77" rx="11"/>
+      <path class="stroke" d="M193 157H226V200H193ZM200 168H218M200 178H214M200 188H211"/>
+      <circle cx="229" cy="186" r="11.5" fill="#dce6fa" stroke="currentColor" stroke-width="3"/>
+      <path class="stroke" d="m237 194 10 10"/>
+      <text x="219" y="250" class="small middle">Lexical seeds</text>
+    </g>
+    <g id="query-expansion">
+      <rect class="card" x="289" y="144" width="72" height="77" rx="11"/>
+      <path class="stroke" d="m325 182-16-16m16 16 17-16m-17 16-14 19m14-19 15 19"/>
+      <circle class="tint" cx="325" cy="182" r="7"/>
+      <circle class="card" cx="309" cy="166" r="5"/>
+      <circle class="card" cx="342" cy="166" r="5"/>
+      <circle class="card" cx="311" cy="201" r="5"/>
+      <circle class="card" cx="340" cy="201" r="5"/>
+      <text x="325" y="250" class="small middle">Expand</text>
+      <text x="325" y="271" class="compact middle tint">≤2 hops</text>
+    </g>
+    <g id="context-reranking">
+      <rect class="card" x="393" y="144" width="73" height="77" rx="11"/>
+      <rect class="tint" x="406" y="158" width="46" height="11" rx="4"/>
+      <rect class="tint" x="406" y="178" width="35" height="11" rx="4" opacity=".62"/>
+      <rect class="tint" x="406" y="198" width="23" height="11" rx="4" opacity=".35"/>
+      <text x="430" y="250" class="small middle">Rerank</text>
+    </g>
+    <g id="risk-precedents" class="risk">
+      <rect x="506" y="90" width="136" height="90" rx="10" fill="#f5e6ee" stroke="#be889f" stroke-width="1.8"/>
+      <use href="#case-card" x="531" y="97" width="36" height="46"/>
+      <use href="#case-card" x="581" y="97" width="36" height="46"/>
+      <text x="574" y="165" class="compact middle">Risk precedents</text>
+    </g>
+    <g id="benign-counterexamples" class="benign">
+      <rect x="506" y="188" width="136" height="91" rx="10" fill="#e2f0ee" stroke="#8fb5ae" stroke-width="1.8"/>
+      <use href="#case-card" x="531" y="192" width="36" height="46"/>
+      <use href="#case-card" x="581" y="192" width="36" height="46"/>
+      <text x="574" y="251" class="compact middle">Benign</text>
+      <text x="574" y="271" class="compact middle">counterexamples</text>
+    </g>
+  </g>
+
+  <g id="panel-decision" class="decision">
+    <text x="694" y="50" class="panel-title tint">(b) Current decision</text>
+    <g id="evidence-features">
+      <rect x="710" y="93" width="189" height="162" rx="12" fill="#fff" stroke="#bfa4b5" stroke-width="1.8"/>
+      <g id="weighted-vote">
+        <rect x="733" y="112" width="50" height="18" rx="4" fill="#8f3b54"/>
+        <rect x="786" y="112" width="27" height="18" rx="4" fill="#a76378"/>
+        <rect x="816" y="112" width="33" height="18" rx="4" fill="#78b0a6"/>
+        <rect x="852" y="112" width="23" height="18" rx="4" fill="#9acbc1"/>
+        <text x="804.5" y="153" class="small middle">Weighted vote <tspan font-style="italic">c</tspan></text>
+      </g>
+      <path d="M725 168H883" stroke="#ded0db" stroke-width="1.5"/>
+      <g id="top-case-contrast">
+        <rect x="733" y="187" width="50" height="11" rx="4" fill="#8f3b54"/>
+        <rect x="825" y="187" width="50" height="11" rx="4" fill="#e2eeeb"/>
+        <rect x="825" y="187" width="33" height="11" rx="4" fill="#78b0a6"/>
+        <text x="804" y="202" class="math middle">−</text>
+        <text x="804.5" y="236" class="small middle">Top-case contrast <tspan font-style="italic">d</tspan></text>
+      </g>
+    </g>
+    <g id="base-scores">
+      <rect x="710" y="270" width="217" height="44" rx="9" fill="#fdfbfc" stroke="#bfa4b5" stroke-width="1.8"/>
+      <path class="stroke" d="M724 302v-8m8 8v-13m8 13v-20"/>
+      <text x="752" y="299" class="math">b(x)</text>
+      <path d="M799 278v28" stroke="#ded0db" stroke-width="1.5"/>
+      <path class="stroke" d="M813 281h11l5 5v17h-16Zm3 11h9m-9 5h9" style="stroke-width:1.8"/>
+      <text x="838" y="298" class="compact">Text guard</text>
+    </g>
+    <g id="active-rule">
+      <rect x="946" y="117" width="125" height="122" rx="13" fill="#fcf9fc" stroke="#9b6c8a" stroke-width="2.2"/>
+      <use href="#sliders" x="963.5" y="128" width="90" height="69"/>
+      <text x="1008.5" y="224" class="label middle">Rule <tspan font-style="italic">s</tspan><tspan baseline-shift="sub" class="sub">t</tspan></text>
+    </g>
+    <g id="calibrated-threshold">
+      <rect x="1103" y="140" width="79" height="89" rx="10" fill="#fff" stroke="#bfa4b5" stroke-width="1.8"/>
+      <path class="stroke" d="M1117 185a25 25 0 0 1 51 0m-25 0 15-15"/>
+      <circle class="tint" cx="1143" cy="185" r="4"/>
+      <path class="track" d="M1118 195H1168"/>
+      <text x="1143" y="218" class="math middle">τ</text>
+      <text x="1142" y="256" class="small middle">Threshold</text>
+    </g>
+    <g id="allow" class="benign">
+      <use href="#check" x="1220" y="110" width="44" height="44"/>
+      <text x="1271" y="138" class="compact tint">≤ τ</text>
+      <text x="1242" y="174" class="label middle">Allow</text>
+    </g>
+    <g id="block" class="risk">
+      <circle class="card" cx="1242" cy="232" r="20"/>
+      <path class="stroke" d="M1232 232H1252" style="stroke-width:4.3"/>
+      <text x="1271" y="238" class="compact tint">&gt; τ</text>
+      <text x="1242" y="275" class="label middle">Block</text>
+    </g>
+    <text x="1145" y="340" class="small middle tint">Next round</text>
+  </g>
+
+  <g id="panel-revision" class="revision">
+    <text x="28" y="412" class="panel-title tint">(c) RSI revision and validation</text>
+    <g id="adjudicated-feedback" transform="translate(0 10)">
+      <rect x="40" y="448" width="126" height="148" rx="12" fill="#fbfdf9" stroke="#afc2a5" stroke-width="1.8"/>
+      <use href="#case-card" x="61" y="470" width="49" height="63" transform="rotate(-9 85 501)"/>
+      <use href="#case-card" x="83" y="471" width="49" height="63"/>
+      <use href="#check" x="104" y="508" width="31" height="31"/>
+      <text x="103" y="564" class="label middle">Labeled</text>
+      <text x="103" y="587" class="label middle">feedback</text>
+    </g>
+    <g id="operator-selection" transform="translate(0 10)">
+      <rect x="200" y="448" width="136" height="148" rx="12" fill="#fbfdf9" stroke="#afc2a5" stroke-width="1.8"/>
+      <g transform="translate(223 460)">
+        <rect x="0" y="0" width="41" height="33" rx="7" fill="#e4eddf" stroke="#9db293" stroke-width="2.1"/>
+        <rect x="49" y="0" width="41" height="33" rx="7" fill="#668259"/>
+        <rect x="0" y="40" width="41" height="33" rx="7" fill="#e4eddf" stroke="#9db293" stroke-width="2.1"/>
+        <rect x="49" y="40" width="41" height="33" rx="7" fill="#e4eddf" stroke="#9db293" stroke-width="2.1"/>
+        <path class="stroke" d="M10 22H29M11 17H24M10 62H29M12 56H20M59 62H78M61 56H70" style="stroke-width:2.3"/>
+        <path d="m60 17 6 6 13-13" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="268" y="561" class="label middle">Feature</text>
+      <text x="268" y="584" class="label middle">operators</text>
+    </g>
+    <g id="candidate-blend" transform="translate(0 10)">
+      <rect x="373" y="448" width="160" height="148" rx="12" fill="#fbfdf9" stroke="#afc2a5" stroke-width="1.8"/>
+      <use href="#sliders" x="406" y="461" width="94" height="72"/>
+      <text x="453" y="551" class="math middle">(1−λ)s<tspan baseline-shift="sub" class="sub">t</tspan> + λh</text>
+      <text x="453" y="582" class="label middle">Fit and blend</text>
+    </g>
+    <g id="latest-validation">
+      <rect x="591" y="438" width="286" height="88" rx="12" fill="#fbfdf9" stroke="#afc2a5" stroke-width="1.8"/>
+      <rect x="608" y="456" width="46" height="51" rx="6" fill="#dae9d3" stroke="#719568" stroke-width="2.1"/>
+      <path class="stroke" d="M616 470H646M619 481H644M619 493H636" style="stroke-width:2.2"/>
+      <text x="679" y="473" class="label">Latest window</text>
+      <text x="679" y="505" class="small">Gain ≥ margin</text>
+    </g>
+    <g id="accumulated-validation">
+      <rect x="591" y="557" width="286" height="88" rx="12" fill="#fbfdf9" stroke="#afc2a5" stroke-width="1.8"/>
+      <g transform="translate(607 576)">
+        <rect x="1" y="3" width="24" height="45" rx="4" fill="#eef3e9" stroke="#93ab89" stroke-width="1.8"/>
+        <rect x="16" y="1" width="24" height="45" rx="4" fill="#e7f0e2" stroke="#93ab89" stroke-width="1.8"/>
+        <rect x="31" y="-1" width="24" height="45" rx="4" fill="#dae9d3" stroke="#719568" stroke-width="2.1"/>
+        <path class="stroke" d="M36 12H50M36 21H50M36 30H47" style="stroke-width:2"/>
+      </g>
+      <text x="679" y="592" class="label">Cumulative window</text>
+      <text x="679" y="624" class="small">Gain ≥ margin</text>
+    </g>
+  </g>
+
+  <g id="panel-rule-choice" class="choice">
+    <text x="963" y="412" class="panel-title tint">(d) Select next rule</text>
+    <g id="two-window-gate">
+      <path d="m1020 479 39 52-39 52-39-52Z" fill="#fffaf0" stroke="#9f804d" stroke-width="2.6"/>
+      <text x="1020" y="538" class="small middle" font-weight="700">AND</text>
+      <text x="1060" y="462" class="compact middle tint">Yes</text>
+      <text x="1061" y="618" class="compact middle tint">No</text>
+    </g>
+    <g id="adopt-revision">
+      <rect x="1093" y="440" width="116" height="66" rx="10" fill="#f4e8cb" stroke="#ac8b4c" stroke-width="2.3"/>
+      <use href="#check" x="1100" y="455" width="36" height="36"/>
+      <text x="1141" y="467" class="label">Adopt</text>
+      <text x="1141" y="492" class="math">s̃<tspan baseline-shift="sub" class="sub">t</tspan></text>
+    </g>
+    <g id="retain-rule">
+      <rect x="1093" y="561" width="116" height="66" rx="10" fill="#fffaf0" stroke="#ac8b4c" stroke-width="2"/>
+      <circle class="card" cx="1118" cy="594" r="15.5"/>
+      <path class="stroke" d="M1110 594h16" style="stroke-width:2.8"/>
+      <text x="1141" y="588" class="label">Retain</text>
+      <text x="1141" y="613" class="math">s<tspan baseline-shift="sub" class="sub">t</tspan></text>
+    </g>
+    <g id="next-rule">
+      <circle cx="1265" cy="531" r="27" fill="#fffaf0" stroke="#9f804d" stroke-width="2.8"/>
+      <text x="1265" y="539" class="math middle">s<tspan baseline-shift="sub" class="sub">t+1</tspan></text>
+    </g>
+  </g>
+</svg>
+</figure>
+</body>
+</html>

@@ -1,0 +1,38 @@
+[
+  {
+    "target": "0.01",
+    "error": "Misses",
+    "n": 2070,
+    "corrected": 18,
+    "introduced": 7,
+    "wrong_in_both": 74,
+    "correct_in_both": 1971
+  },
+  {
+    "target": "0.01",
+    "error": "False blocks",
+    "n": 1848,
+    "corrected": 7,
+    "introduced": 3,
+    "wrong_in_both": 23,
+    "correct_in_both": 1815
+  },
+  {
+    "target": "0.05",
+    "error": "Misses",
+    "n": 2070,
+    "corrected": 6,
+    "introduced": 4,
+    "wrong_in_both": 23,
+    "correct_in_both": 2037
+  },
+  {
+    "target": "0.05",
+    "error": "False blocks",
+    "n": 1848,
+    "corrected": 19,
+    "introduced": 30,
+    "wrong_in_both": 98,
+    "correct_in_both": 1701
+  }
+]

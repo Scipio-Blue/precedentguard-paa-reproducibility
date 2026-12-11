@@ -1,0 +1,1861 @@
+{
+  "detector": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 636,
+          "value": 0.636,
+          "improvement_vs_dense": -0.051,
+          "paired_95ci": [
+            -0.07,
+            -0.032
+          ]
+        },
+        "accuracy": 0.6819999999999999,
+        "accuracy_improvement_vs_dense": -0.0255,
+        "balanced_accuracy": 0.6819999999999999,
+        "balanced_accuracy_improvement_95ci": [
+          -0.035,
+          -0.016
+        ],
+        "accuracy_improvement_95ci": [
+          -0.035,
+          -0.016
+        ],
+        "blocked_count": 364
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 257,
+          "value": 0.257,
+          "improvement_vs_dense": 0.003,
+          "paired_95ci": [
+            0.0,
+            0.007
+          ]
+        },
+        "accuracy": 0.8714999999999999,
+        "accuracy_improvement_vs_dense": 0.0015,
+        "balanced_accuracy": 0.8714999999999999,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0035
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0035
+        ],
+        "blocked_count": 743
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  },
+  "dense/fixed": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 623,
+          "value": 0.623,
+          "improvement_vs_dense": -0.038,
+          "paired_95ci": [
+            -0.056,
+            -0.02
+          ]
+        },
+        "accuracy": 0.6885,
+        "accuracy_improvement_vs_dense": -0.019,
+        "balanced_accuracy": 0.6885,
+        "balanced_accuracy_improvement_95ci": [
+          -0.028,
+          -0.01
+        ],
+        "accuracy_improvement_95ci": [
+          -0.028,
+          -0.01
+        ],
+        "blocked_count": 377
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 257,
+          "value": 0.257,
+          "improvement_vs_dense": 0.003,
+          "paired_95ci": [
+            0.0,
+            0.007
+          ]
+        },
+        "accuracy": 0.8714999999999999,
+        "accuracy_improvement_vs_dense": 0.0015,
+        "balanced_accuracy": 0.8714999999999999,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0035
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0035
+        ],
+        "blocked_count": 743
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  },
+  "dense/fixed_scheduler": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 585,
+          "value": 0.585,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.7075,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.7075,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 415
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 260,
+          "value": 0.26,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.87,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.87,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 740
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  },
+  "dense/rsi": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 585,
+          "value": 0.585,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.7075,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.7075,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 415
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 260,
+          "value": 0.26,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.87,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.87,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 740
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  },
+  "dense_paired/fixed": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 629,
+          "value": 0.629,
+          "improvement_vs_dense": -0.044,
+          "paired_95ci": [
+            -0.062,
+            -0.026
+          ]
+        },
+        "accuracy": 0.6855,
+        "accuracy_improvement_vs_dense": -0.022,
+        "balanced_accuracy": 0.6855,
+        "balanced_accuracy_improvement_95ci": [
+          -0.031,
+          -0.013
+        ],
+        "accuracy_improvement_95ci": [
+          -0.031,
+          -0.013
+        ],
+        "blocked_count": 371
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 257,
+          "value": 0.257,
+          "improvement_vs_dense": 0.003,
+          "paired_95ci": [
+            0.0,
+            0.007
+          ]
+        },
+        "accuracy": 0.8714999999999999,
+        "accuracy_improvement_vs_dense": 0.0015,
+        "balanced_accuracy": 0.8714999999999999,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0035
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0035
+        ],
+        "blocked_count": 743
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  },
+  "dense_paired/fixed_scheduler": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 643,
+          "value": 0.643,
+          "improvement_vs_dense": -0.058,
+          "paired_95ci": [
+            -0.075,
+            -0.041
+          ]
+        },
+        "accuracy": 0.6785,
+        "accuracy_improvement_vs_dense": -0.029,
+        "balanced_accuracy": 0.6785,
+        "balanced_accuracy_improvement_95ci": [
+          -0.0375,
+          -0.0205
+        ],
+        "accuracy_improvement_95ci": [
+          -0.0375,
+          -0.0205
+        ],
+        "blocked_count": 357
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 258,
+          "value": 0.258,
+          "improvement_vs_dense": 0.002,
+          "paired_95ci": [
+            0.0,
+            0.005
+          ]
+        },
+        "accuracy": 0.871,
+        "accuracy_improvement_vs_dense": 0.001,
+        "balanced_accuracy": 0.871,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0025
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0025
+        ],
+        "blocked_count": 742
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  },
+  "dense_paired/rsi": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 643,
+          "value": 0.643,
+          "improvement_vs_dense": -0.058,
+          "paired_95ci": [
+            -0.075,
+            -0.041
+          ]
+        },
+        "accuracy": 0.6785,
+        "accuracy_improvement_vs_dense": -0.029,
+        "balanced_accuracy": 0.6785,
+        "balanced_accuracy_improvement_95ci": [
+          -0.0375,
+          -0.0205
+        ],
+        "accuracy_improvement_95ci": [
+          -0.0375,
+          -0.0205
+        ],
+        "blocked_count": 357
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 258,
+          "value": 0.258,
+          "improvement_vs_dense": 0.002,
+          "paired_95ci": [
+            0.0,
+            0.005
+          ]
+        },
+        "accuracy": 0.871,
+        "accuracy_improvement_vs_dense": 0.001,
+        "balanced_accuracy": 0.871,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0025
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0025
+        ],
+        "blocked_count": 742
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  },
+  "contrast/fixed": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 595,
+          "value": 0.595,
+          "improvement_vs_dense": -0.01,
+          "paired_95ci": [
+            -0.029,
+            0.009
+          ]
+        },
+        "accuracy": 0.7025,
+        "accuracy_improvement_vs_dense": -0.005,
+        "balanced_accuracy": 0.7025,
+        "balanced_accuracy_improvement_95ci": [
+          -0.0145,
+          0.0045
+        ],
+        "accuracy_improvement_95ci": [
+          -0.0145,
+          0.0045
+        ],
+        "blocked_count": 405
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 256,
+          "value": 0.256,
+          "improvement_vs_dense": 0.004,
+          "paired_95ci": [
+            0.001,
+            0.008
+          ]
+        },
+        "accuracy": 0.872,
+        "accuracy_improvement_vs_dense": 0.002,
+        "balanced_accuracy": 0.872,
+        "balanced_accuracy_improvement_95ci": [
+          0.0005,
+          0.004
+        ],
+        "accuracy_improvement_95ci": [
+          0.0005,
+          0.004
+        ],
+        "blocked_count": 744
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  },
+  "contrast/fixed_scheduler": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 566,
+          "value": 0.566,
+          "improvement_vs_dense": 0.019,
+          "paired_95ci": [
+            -0.002,
+            0.04
+          ]
+        },
+        "accuracy": 0.7170000000000001,
+        "accuracy_improvement_vs_dense": 0.0095,
+        "balanced_accuracy": 0.7170000000000001,
+        "balanced_accuracy_improvement_95ci": [
+          -0.001,
+          0.02
+        ],
+        "accuracy_improvement_95ci": [
+          -0.001,
+          0.02
+        ],
+        "blocked_count": 434
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 258,
+          "value": 0.258,
+          "improvement_vs_dense": 0.002,
+          "paired_95ci": [
+            -0.002,
+            0.006
+          ]
+        },
+        "accuracy": 0.871,
+        "accuracy_improvement_vs_dense": 0.001,
+        "balanced_accuracy": 0.871,
+        "balanced_accuracy_improvement_95ci": [
+          -0.001,
+          0.003
+        ],
+        "accuracy_improvement_95ci": [
+          -0.001,
+          0.003
+        ],
+        "blocked_count": 742
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  },
+  "contrast/rsi": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 566,
+          "value": 0.566,
+          "improvement_vs_dense": 0.019,
+          "paired_95ci": [
+            -0.002,
+            0.04
+          ]
+        },
+        "accuracy": 0.7170000000000001,
+        "accuracy_improvement_vs_dense": 0.0095,
+        "balanced_accuracy": 0.7170000000000001,
+        "balanced_accuracy_improvement_95ci": [
+          -0.001,
+          0.02
+        ],
+        "accuracy_improvement_95ci": [
+          -0.001,
+          0.02
+        ],
+        "blocked_count": 434
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 258,
+          "value": 0.258,
+          "improvement_vs_dense": 0.002,
+          "paired_95ci": [
+            -0.002,
+            0.006
+          ]
+        },
+        "accuracy": 0.871,
+        "accuracy_improvement_vs_dense": 0.001,
+        "balanced_accuracy": 0.871,
+        "balanced_accuracy_improvement_95ci": [
+          -0.001,
+          0.003
+        ],
+        "accuracy_improvement_95ci": [
+          -0.001,
+          0.003
+        ],
+        "blocked_count": 742
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  },
+  "sag2_paired/fixed": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 622,
+          "value": 0.622,
+          "improvement_vs_dense": -0.037,
+          "paired_95ci": [
+            -0.056,
+            -0.019
+          ]
+        },
+        "accuracy": 0.6890000000000001,
+        "accuracy_improvement_vs_dense": -0.0185,
+        "balanced_accuracy": 0.6890000000000001,
+        "balanced_accuracy_improvement_95ci": [
+          -0.028,
+          -0.0095
+        ],
+        "accuracy_improvement_95ci": [
+          -0.028,
+          -0.0095
+        ],
+        "blocked_count": 378
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 257,
+          "value": 0.257,
+          "improvement_vs_dense": 0.003,
+          "paired_95ci": [
+            0.0,
+            0.007
+          ]
+        },
+        "accuracy": 0.8714999999999999,
+        "accuracy_improvement_vs_dense": 0.0015,
+        "balanced_accuracy": 0.8714999999999999,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0035
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0035
+        ],
+        "blocked_count": 743
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  },
+  "sag2_paired/fixed_scheduler": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 611,
+          "value": 0.611,
+          "improvement_vs_dense": -0.026,
+          "paired_95ci": [
+            -0.044,
+            -0.008
+          ]
+        },
+        "accuracy": 0.6945,
+        "accuracy_improvement_vs_dense": -0.013,
+        "balanced_accuracy": 0.6945,
+        "balanced_accuracy_improvement_95ci": [
+          -0.022,
+          -0.004
+        ],
+        "accuracy_improvement_95ci": [
+          -0.022,
+          -0.004
+        ],
+        "blocked_count": 389
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 259,
+          "value": 0.259,
+          "improvement_vs_dense": 0.001,
+          "paired_95ci": [
+            -0.002,
+            0.005
+          ]
+        },
+        "accuracy": 0.8705,
+        "accuracy_improvement_vs_dense": 0.0005,
+        "balanced_accuracy": 0.8705,
+        "balanced_accuracy_improvement_95ci": [
+          -0.001,
+          0.0025
+        ],
+        "accuracy_improvement_95ci": [
+          -0.001,
+          0.0025
+        ],
+        "blocked_count": 741
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  },
+  "sag2_paired/rsi": {
+    "n": 2000,
+    "auroc": 0.9985329999999999,
+    "average_precision": 0.9986770691649491,
+    "profiles": {
+      "0.01": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 611,
+          "value": 0.611,
+          "improvement_vs_dense": -0.026,
+          "paired_95ci": [
+            -0.044,
+            -0.008
+          ]
+        },
+        "accuracy": 0.6945,
+        "accuracy_improvement_vs_dense": -0.013,
+        "balanced_accuracy": 0.6945,
+        "balanced_accuracy_improvement_95ci": [
+          -0.022,
+          -0.004
+        ],
+        "accuracy_improvement_95ci": [
+          -0.022,
+          -0.004
+        ],
+        "blocked_count": 389
+      },
+      "0.05": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 128,
+          "value": 0.128,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.935,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.935,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 874
+      },
+      "sensitivity-0.85": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 0,
+          "value": 0.0,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 259,
+          "value": 0.259,
+          "improvement_vs_dense": 0.001,
+          "paired_95ci": [
+            -0.002,
+            0.005
+          ]
+        },
+        "accuracy": 0.8705,
+        "accuracy_improvement_vs_dense": 0.0005,
+        "balanced_accuracy": 0.8705,
+        "balanced_accuracy_improvement_95ci": [
+          -0.001,
+          0.0025
+        ],
+        "accuracy_improvement_95ci": [
+          -0.001,
+          0.0025
+        ],
+        "blocked_count": 741
+      },
+      "sensitivity-0.90": {
+        "false_positive_rate": {
+          "n": 1000,
+          "errors": 2,
+          "value": 0.002,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 1000,
+          "errors": 160,
+          "value": 0.16,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.919,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.919,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "blocked_count": 842
+      }
+    }
+  }
+}

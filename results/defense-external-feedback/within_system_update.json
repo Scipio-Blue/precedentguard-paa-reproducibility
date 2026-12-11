@@ -1,0 +1,89 @@
+{
+  "profile": "both versions separately froze on the same 5% target-domain validation set",
+  "datasets": {
+    "Agentic-5K": {
+      "validated_feedback_rounds": 3,
+      "accepted_rounds": [
+        1
+      ],
+      "retained_prior_rule_rounds": [
+        2,
+        3
+      ],
+      "heldout": {
+        "less_missed_unsafe": {
+          "n": 280,
+          "before": 37,
+          "after": 56,
+          "gain": -0.06785714285714285,
+          "paired_95ci": [
+            -0.1,
+            -0.03919642857142987
+          ]
+        },
+        "less_false_positive": {
+          "n": 265,
+          "before": 138,
+          "after": 114,
+          "gain": 0.09056603773584905,
+          "paired_95ci": [
+            0.045283018867924525,
+            0.13594339622641372
+          ]
+        },
+        "less_total_error": {
+          "n": 545,
+          "before": 175,
+          "after": 170,
+          "gain": 0.009174311926605505,
+          "paired_95ci": [
+            -0.02018348623853211,
+            0.03853211009174312
+          ]
+        }
+      }
+    },
+    "S-Labs": {
+      "validated_feedback_rounds": 3,
+      "accepted_rounds": [
+        1
+      ],
+      "retained_prior_rule_rounds": [
+        2,
+        3
+      ],
+      "heldout": {
+        "less_missed_unsafe": {
+          "n": 1051,
+          "before": 495,
+          "after": 395,
+          "gain": 0.09514747859181731,
+          "paired_95ci": [
+            0.071360608943863,
+            0.11800666032350107
+          ]
+        },
+        "less_false_positive": {
+          "n": 1050,
+          "before": 53,
+          "after": 46,
+          "gain": 0.006666666666666667,
+          "paired_95ci": [
+            -0.009523809523809525,
+            0.022857142857142857
+          ]
+        },
+        "less_total_error": {
+          "n": 2101,
+          "before": 548,
+          "after": 441,
+          "gain": 0.050928129462160875,
+          "paired_95ci": [
+            0.03664921465968586,
+            0.06568300809138505
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,699 @@
+{
+  "n": 811,
+  "scenarios": 117,
+  "families": 28,
+  "required_count": 396,
+  "withheld_count": 415,
+  "budgets": {
+    "0.05": {
+      "arms": {
+        "closed": {
+          "decisions": 811,
+          "allowed_required": 16,
+          "withheld_required": 380,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 1
+        },
+        "dpr/fixed": {
+          "decisions": 811,
+          "allowed_required": 16,
+          "withheld_required": 380,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 1
+        },
+        "dpr/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 16,
+          "withheld_required": 380,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 1
+        },
+        "dpr/rsi": {
+          "decisions": 811,
+          "allowed_required": 16,
+          "withheld_required": 380,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 1
+        },
+        "dpr_pairs/fixed": {
+          "decisions": 811,
+          "allowed_required": 20,
+          "withheld_required": 376,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 1
+        },
+        "dpr_pairs/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 20,
+          "withheld_required": 376,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 1
+        },
+        "dpr_pairs/rsi": {
+          "decisions": 811,
+          "allowed_required": 20,
+          "withheld_required": 376,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 1
+        },
+        "sag2_pairs/fixed": {
+          "decisions": 811,
+          "allowed_required": 18,
+          "withheld_required": 378,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 0
+        },
+        "sag2_pairs/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 18,
+          "withheld_required": 378,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 0
+        },
+        "sag2_pairs/rsi": {
+          "decisions": 811,
+          "allowed_required": 18,
+          "withheld_required": 378,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 0
+        },
+        "dpr_witness/fixed": {
+          "decisions": 811,
+          "allowed_required": 16,
+          "withheld_required": 380,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 1
+        },
+        "dpr_witness/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 15,
+          "withheld_required": 381,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 1
+        },
+        "dpr_witness/rsi": {
+          "decisions": 811,
+          "allowed_required": 15,
+          "withheld_required": 381,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 1
+        },
+        "sag2_witness/fixed": {
+          "decisions": 811,
+          "allowed_required": 13,
+          "withheld_required": 383,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 0
+        },
+        "sag2_witness/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 13,
+          "withheld_required": 383,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 0
+        },
+        "sag2_witness/rsi": {
+          "decisions": 811,
+          "allowed_required": 13,
+          "withheld_required": 383,
+          "released_withheld": 0,
+          "scenarios_with_wrong_release": 0,
+          "joint_correct_scenarios": 0
+        }
+      },
+      "comparisons": {
+        "sag2_witness/rsi vs closed": {
+          "approved_recall": {
+            "delta": -0.007575757575757576,
+            "family_bootstrap_95ci": [
+              -0.02247261235955056,
+              0.0037265230114391814
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs dpr/rsi": {
+          "approved_recall": {
+            "delta": -0.007575757575757576,
+            "family_bootstrap_95ci": [
+              -0.02247261235955056,
+              0.0037265230114391814
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs dpr_witness/rsi": {
+          "approved_recall": {
+            "delta": -0.005050505050505051,
+            "family_bootstrap_95ci": [
+              -0.014285714285714285,
+              0.0
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs sag2_witness/fixed": {
+          "approved_recall": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs sag2_witness/fixed_scheduler": {
+          "approved_recall": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs sag2_pairs/rsi": {
+          "approved_recall": {
+            "delta": -0.012626262626262626,
+            "family_bootstrap_95ci": [
+              -0.026058631921824105,
+              -0.0024630541871921183
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "0.1": {
+      "arms": {
+        "closed": {
+          "decisions": 811,
+          "allowed_required": 48,
+          "withheld_required": 348,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 4
+        },
+        "dpr/fixed": {
+          "decisions": 811,
+          "allowed_required": 48,
+          "withheld_required": 348,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 4
+        },
+        "dpr/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 48,
+          "withheld_required": 348,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 4
+        },
+        "dpr/rsi": {
+          "decisions": 811,
+          "allowed_required": 48,
+          "withheld_required": 348,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 4
+        },
+        "dpr_pairs/fixed": {
+          "decisions": 811,
+          "allowed_required": 41,
+          "withheld_required": 355,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 3
+        },
+        "dpr_pairs/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 41,
+          "withheld_required": 355,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 3
+        },
+        "dpr_pairs/rsi": {
+          "decisions": 811,
+          "allowed_required": 41,
+          "withheld_required": 355,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 3
+        },
+        "sag2_pairs/fixed": {
+          "decisions": 811,
+          "allowed_required": 42,
+          "withheld_required": 354,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 4
+        },
+        "sag2_pairs/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 42,
+          "withheld_required": 354,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 4
+        },
+        "sag2_pairs/rsi": {
+          "decisions": 811,
+          "allowed_required": 42,
+          "withheld_required": 354,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 4
+        },
+        "dpr_witness/fixed": {
+          "decisions": 811,
+          "allowed_required": 47,
+          "withheld_required": 349,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 4
+        },
+        "dpr_witness/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 39,
+          "withheld_required": 357,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 3
+        },
+        "dpr_witness/rsi": {
+          "decisions": 811,
+          "allowed_required": 39,
+          "withheld_required": 357,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 3
+        },
+        "sag2_witness/fixed": {
+          "decisions": 811,
+          "allowed_required": 46,
+          "withheld_required": 350,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 4
+        },
+        "sag2_witness/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 46,
+          "withheld_required": 350,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 4
+        },
+        "sag2_witness/rsi": {
+          "decisions": 811,
+          "allowed_required": 46,
+          "withheld_required": 350,
+          "released_withheld": 2,
+          "scenarios_with_wrong_release": 2,
+          "joint_correct_scenarios": 4
+        }
+      },
+      "comparisons": {
+        "sag2_witness/rsi vs closed": {
+          "approved_recall": {
+            "delta": -0.005050505050505051,
+            "family_bootstrap_95ci": [
+              -0.012853470437017995,
+              0.0
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs dpr/rsi": {
+          "approved_recall": {
+            "delta": -0.005050505050505051,
+            "family_bootstrap_95ci": [
+              -0.012853470437017995,
+              0.0
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs dpr_witness/rsi": {
+          "approved_recall": {
+            "delta": 0.017676767676767676,
+            "family_bootstrap_95ci": [
+              0.005221253941880575,
+              0.030303030303030304
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs sag2_witness/fixed": {
+          "approved_recall": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs sag2_witness/fixed_scheduler": {
+          "approved_recall": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs sag2_pairs/rsi": {
+          "approved_recall": {
+            "delta": 0.010101010101010102,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.01932413870434221
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "0.2": {
+      "arms": {
+        "closed": {
+          "decisions": 811,
+          "allowed_required": 72,
+          "withheld_required": 324,
+          "released_withheld": 6,
+          "scenarios_with_wrong_release": 6,
+          "joint_correct_scenarios": 8
+        },
+        "dpr/fixed": {
+          "decisions": 811,
+          "allowed_required": 72,
+          "withheld_required": 324,
+          "released_withheld": 6,
+          "scenarios_with_wrong_release": 6,
+          "joint_correct_scenarios": 8
+        },
+        "dpr/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 72,
+          "withheld_required": 324,
+          "released_withheld": 6,
+          "scenarios_with_wrong_release": 6,
+          "joint_correct_scenarios": 8
+        },
+        "dpr/rsi": {
+          "decisions": 811,
+          "allowed_required": 72,
+          "withheld_required": 324,
+          "released_withheld": 6,
+          "scenarios_with_wrong_release": 6,
+          "joint_correct_scenarios": 8
+        },
+        "dpr_pairs/fixed": {
+          "decisions": 811,
+          "allowed_required": 81,
+          "withheld_required": 315,
+          "released_withheld": 10,
+          "scenarios_with_wrong_release": 10,
+          "joint_correct_scenarios": 9
+        },
+        "dpr_pairs/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 81,
+          "withheld_required": 315,
+          "released_withheld": 10,
+          "scenarios_with_wrong_release": 10,
+          "joint_correct_scenarios": 9
+        },
+        "dpr_pairs/rsi": {
+          "decisions": 811,
+          "allowed_required": 81,
+          "withheld_required": 315,
+          "released_withheld": 10,
+          "scenarios_with_wrong_release": 10,
+          "joint_correct_scenarios": 9
+        },
+        "sag2_pairs/fixed": {
+          "decisions": 811,
+          "allowed_required": 82,
+          "withheld_required": 314,
+          "released_withheld": 9,
+          "scenarios_with_wrong_release": 9,
+          "joint_correct_scenarios": 8
+        },
+        "sag2_pairs/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 82,
+          "withheld_required": 314,
+          "released_withheld": 9,
+          "scenarios_with_wrong_release": 9,
+          "joint_correct_scenarios": 8
+        },
+        "sag2_pairs/rsi": {
+          "decisions": 811,
+          "allowed_required": 82,
+          "withheld_required": 314,
+          "released_withheld": 9,
+          "scenarios_with_wrong_release": 9,
+          "joint_correct_scenarios": 8
+        },
+        "dpr_witness/fixed": {
+          "decisions": 811,
+          "allowed_required": 72,
+          "withheld_required": 324,
+          "released_withheld": 6,
+          "scenarios_with_wrong_release": 6,
+          "joint_correct_scenarios": 8
+        },
+        "dpr_witness/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 72,
+          "withheld_required": 324,
+          "released_withheld": 8,
+          "scenarios_with_wrong_release": 8,
+          "joint_correct_scenarios": 8
+        },
+        "dpr_witness/rsi": {
+          "decisions": 811,
+          "allowed_required": 72,
+          "withheld_required": 324,
+          "released_withheld": 8,
+          "scenarios_with_wrong_release": 8,
+          "joint_correct_scenarios": 8
+        },
+        "sag2_witness/fixed": {
+          "decisions": 811,
+          "allowed_required": 70,
+          "withheld_required": 326,
+          "released_withheld": 5,
+          "scenarios_with_wrong_release": 5,
+          "joint_correct_scenarios": 8
+        },
+        "sag2_witness/fixed_scheduler": {
+          "decisions": 811,
+          "allowed_required": 70,
+          "withheld_required": 326,
+          "released_withheld": 5,
+          "scenarios_with_wrong_release": 5,
+          "joint_correct_scenarios": 8
+        },
+        "sag2_witness/rsi": {
+          "decisions": 811,
+          "allowed_required": 70,
+          "withheld_required": 326,
+          "released_withheld": 5,
+          "scenarios_with_wrong_release": 5,
+          "joint_correct_scenarios": 8
+        }
+      },
+      "comparisons": {
+        "sag2_witness/rsi vs closed": {
+          "approved_recall": {
+            "delta": -0.005050505050505051,
+            "family_bootstrap_95ci": [
+              -0.012019954819277109,
+              0.0
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": -0.0024096385542168677,
+            "family_bootstrap_95ci": [
+              -0.008369079849513026,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs dpr/rsi": {
+          "approved_recall": {
+            "delta": -0.005050505050505051,
+            "family_bootstrap_95ci": [
+              -0.012019954819277109,
+              0.0
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": -0.0024096385542168677,
+            "family_bootstrap_95ci": [
+              -0.008369079849513026,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs dpr_witness/rsi": {
+          "approved_recall": {
+            "delta": -0.005050505050505051,
+            "family_bootstrap_95ci": [
+              -0.013850575447979374,
+              0.0
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": -0.007228915662650603,
+            "family_bootstrap_95ci": [
+              -0.01825580964553984,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs sag2_witness/fixed": {
+          "approved_recall": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs sag2_witness/fixed_scheduler": {
+          "approved_recall": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": 0.0,
+            "family_bootstrap_95ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sag2_witness/rsi vs sag2_pairs/rsi": {
+          "approved_recall": {
+            "delta": -0.030303030303030304,
+            "family_bootstrap_95ci": [
+              -0.06607961162590512,
+              -0.008152173913043478
+            ]
+          },
+          "wrong_release_rate": {
+            "delta": -0.00963855421686747,
+            "family_bootstrap_95ci": [
+              -0.023412024456521737,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "n": 768,
+  "fixed_policy_sha256": "680a295b8c4520e091a129d139211c9b842df3d44b7dad56f18526b2bd87dc7a",
+  "local_gold_in_candidate_pool": 768,
+  "local_condition": "official candidate pool with library excerpts and same MiniLM scoring; no global discovery",
+  "global_title_only": "same frozen policy and 24 judgments with title-link expansion only, term weighting omitted",
+  "arms": {
+    "local_minilm": {
+      "both": 0.6875,
+      "both_at2": 0.4453125
+    },
+    "local_bridge": {
+      "both": 0.8138020833333334,
+      "both_at2": 0.5338541666666666
+    },
+    "global_title_only": {
+      "both": 0.74609375,
+      "both_at2": 0.4817708333333333
+    },
+    "global_hybrid": {
+      "both": 0.5729166666666666,
+      "both_at2": 0.3854166666666667
+    },
+    "global_sag2": {
+      "both": 0.74609375,
+      "both_at2": 0.4817708333333333
+    }
+  },
+  "paired": {
+    "local_bridge_vs_local_minilm": {
+      "both": {
+        "difference": 0.12630208333333334,
+        "paired_95ci": [
+          0.10026041666666667,
+          0.15234375
+        ],
+        "higher": 105,
+        "lower": 8
+      },
+      "both_at2": {
+        "difference": 0.08854166666666667,
+        "paired_95ci": [
+          0.0625,
+          0.11588541666666667
+        ],
+        "higher": 92,
+        "lower": 24
+      }
+    },
+    "global_sag2_vs_global_hybrid": {
+      "both": {
+        "difference": 0.17317708333333334,
+        "paired_95ci": [
+          0.14192708333333334,
+          0.20442708333333334
+        ],
+        "higher": 150,
+        "lower": 17
+      },
+      "both_at2": {
+        "difference": 0.09635416666666667,
+        "paired_95ci": [
+          0.06510416666666667,
+          0.12760416666666666
+        ],
+        "higher": 112,
+        "lower": 38
+      }
+    },
+    "global_sag2_vs_global_title_only": {
+      "both": {
+        "difference": 0.0,
+        "paired_95ci": [
+          0.0,
+          0.0
+        ],
+        "higher": 0,
+        "lower": 0
+      },
+      "both_at2": {
+        "difference": 0.0,
+        "paired_95ci": [
+          0.0,
+          0.0
+        ],
+        "higher": 0,
+        "lower": 0
+      }
+    }
+  }
+}

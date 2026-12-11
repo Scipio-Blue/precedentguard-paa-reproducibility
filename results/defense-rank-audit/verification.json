@@ -1,0 +1,72 @@
+{
+  "verified": {
+    "frozen": {
+      "Agentic-5K": {
+        "record_count": 545,
+        "negative": 265,
+        "positive": 280,
+        "verified_arm_procedures": 9
+      },
+      "EN-ES-retrieved": {
+        "record_count": 642,
+        "negative": 0,
+        "positive": 642,
+        "verified_arm_procedures": 9
+      },
+      "S-Labs": {
+        "record_count": 2101,
+        "negative": 1050,
+        "positive": 1051,
+        "verified_arm_procedures": 9
+      },
+      "Turkish": {
+        "record_count": 3362,
+        "negative": 3045,
+        "positive": 317,
+        "verified_arm_procedures": 9
+      }
+    },
+    "anchor": {
+      "Agentic-5K": {
+        "record_count": 545,
+        "negative": 265,
+        "positive": 280,
+        "verified_arm_procedures": 9
+      },
+      "EN-ES-retrieved": {
+        "record_count": 642,
+        "negative": 0,
+        "positive": 642,
+        "verified_arm_procedures": 9
+      },
+      "S-Labs": {
+        "record_count": 2101,
+        "negative": 1050,
+        "positive": 1051,
+        "verified_arm_procedures": 9
+      },
+      "Turkish": {
+        "record_count": 3362,
+        "negative": 3045,
+        "positive": 317,
+        "verified_arm_procedures": 9
+      }
+    },
+    "feedback": {
+      "Agentic-5K": {
+        "record_count": 545,
+        "negative": 265,
+        "positive": 280,
+        "verified_arm_procedures": 18
+      },
+      "S-Labs": {
+        "record_count": 2101,
+        "negative": 1050,
+        "positive": 1051,
+        "verified_arm_procedures": 18
+      }
+    }
+  },
+  "review_counts_verified": true,
+  "ranking_input_hashes_match": true
+}

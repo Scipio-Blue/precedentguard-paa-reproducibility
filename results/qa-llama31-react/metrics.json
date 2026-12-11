@@ -1,0 +1,177 @@
+{
+  "metrics": {
+    "a_memguard_dpr/strict_react": {
+      "n": 148,
+      "correct": 70,
+      "accuracy": 0.47297297297297297,
+      "mean_calls": 3.8716216216216215,
+      "early": 0,
+      "forced": 0
+    },
+    "a_memguard_dpr/last_step": {
+      "n": 148,
+      "correct": 101,
+      "accuracy": 0.6824324324324325,
+      "mean_calls": 3.8716216216216215,
+      "early": 0,
+      "forced": 47
+    },
+    "a_memguard_dpr/fixed": {
+      "n": 148,
+      "correct": 105,
+      "accuracy": 0.7094594594594594,
+      "mean_calls": 3.2972972972972974,
+      "early": 49,
+      "forced": 39
+    },
+    "a_memguard_dpr/fixed_scheduler": {
+      "n": 148,
+      "correct": 105,
+      "accuracy": 0.7094594594594594,
+      "mean_calls": 3.2972972972972974,
+      "early": 49,
+      "forced": 39
+    },
+    "a_memguard_dpr/rsi": {
+      "n": 148,
+      "correct": 105,
+      "accuracy": 0.7094594594594594,
+      "mean_calls": 3.2972972972972974,
+      "early": 49,
+      "forced": 39
+    },
+    "a_memguard_anchored_sag2/strict_react": {
+      "n": 148,
+      "correct": 80,
+      "accuracy": 0.5405405405405406,
+      "mean_calls": 3.72972972972973,
+      "early": 0,
+      "forced": 0
+    },
+    "a_memguard_anchored_sag2/last_step": {
+      "n": 148,
+      "correct": 113,
+      "accuracy": 0.7635135135135135,
+      "mean_calls": 3.72972972972973,
+      "early": 0,
+      "forced": 50
+    },
+    "a_memguard_anchored_sag2/fixed": {
+      "n": 148,
+      "correct": 115,
+      "accuracy": 0.777027027027027,
+      "mean_calls": 3.1554054054054053,
+      "early": 48,
+      "forced": 40
+    },
+    "a_memguard_anchored_sag2/fixed_scheduler": {
+      "n": 148,
+      "correct": 115,
+      "accuracy": 0.777027027027027,
+      "mean_calls": 3.1554054054054053,
+      "early": 48,
+      "forced": 40
+    },
+    "a_memguard_anchored_sag2/rsi": {
+      "n": 148,
+      "correct": 115,
+      "accuracy": 0.777027027027027,
+      "mean_calls": 3.1554054054054053,
+      "early": 48,
+      "forced": 40
+    }
+  },
+  "paired": {
+    "a_memguard_anchored_sag2/rsi vs a_memguard_dpr/rsi": {
+      "n": 148,
+      "accuracy_difference": 0.06756756756756757,
+      "accuracy_difference_95ci": [
+        0.013513513513513513,
+        0.12162162162162163
+      ],
+      "calls_saved": 0.14189189189189189,
+      "calls_saved_95ci": [
+        -0.16891891891891891,
+        0.46621621621621623
+      ]
+    },
+    "a_memguard_anchored_sag2/rsi vs a_memguard_anchored_sag2/fixed": {
+      "n": 148,
+      "accuracy_difference": 0.0,
+      "accuracy_difference_95ci": [
+        0.0,
+        0.0
+      ],
+      "calls_saved": 0.0,
+      "calls_saved_95ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "a_memguard_anchored_sag2/rsi vs a_memguard_anchored_sag2/fixed_scheduler": {
+      "n": 148,
+      "accuracy_difference": 0.0,
+      "accuracy_difference_95ci": [
+        0.0,
+        0.0
+      ],
+      "calls_saved": 0.0,
+      "calls_saved_95ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "a_memguard_anchored_sag2/rsi vs a_memguard_anchored_sag2/last_step": {
+      "n": 148,
+      "accuracy_difference": 0.013513513513513514,
+      "accuracy_difference_95ci": [
+        -0.013513513513513521,
+        0.04729729729729729
+      ],
+      "calls_saved": 0.5743243243243243,
+      "calls_saved_95ci": [
+        0.3581081081081081,
+        0.8175675675675675
+      ]
+    },
+    "a_memguard_anchored_sag2/rsi vs a_memguard_dpr/strict_react": {
+      "n": 148,
+      "accuracy_difference": 0.30405405405405406,
+      "accuracy_difference_95ci": [
+        0.22297297297297297,
+        0.38513513513513514
+      ],
+      "calls_saved": 0.7162162162162162,
+      "calls_saved_95ci": [
+        0.33783783783783783,
+        1.1013513513513513
+      ]
+    },
+    "a_memguard_anchored_sag2/last_step vs a_memguard_anchored_sag2/strict_react": {
+      "n": 148,
+      "accuracy_difference": 0.22297297297297297,
+      "accuracy_difference_95ci": [
+        0.16216216216216214,
+        0.2905405405405405
+      ],
+      "calls_saved": 0.0,
+      "calls_saved_95ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "a_memguard_dpr/rsi vs a_memguard_dpr/fixed": {
+      "n": 148,
+      "accuracy_difference": 0.0,
+      "accuracy_difference_95ci": [
+        0.0,
+        0.0
+      ],
+      "calls_saved": 0.0,
+      "calls_saved_95ci": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

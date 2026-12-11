@@ -1,0 +1,31 @@
+{
+  "cases": {
+    "hybrid_four": {
+      "n": 768,
+      "correct": 308,
+      "f1": 0.5131305050307807,
+      "token_total": 394019
+    },
+    "sag2_four": {
+      "n": 768,
+      "correct": 352,
+      "f1": 0.5867138278558316,
+      "token_total": 392753
+    },
+    "hybrid_gate": {
+      "n": 768,
+      "correct": 318,
+      "f1": 0.5284947125824883,
+      "token_total": 371977
+    },
+    "sag2_gate": {
+      "n": 768,
+      "correct": 355,
+      "f1": 0.5935524897726184,
+      "token_total": 364319
+    }
+  },
+  "no_development_id_overlap": true,
+  "same_retrieval_and_generation_budgets": true,
+  "official_evaluator_sha256": "d35fc91a6db21d791dbdda11daf3856e9359f5701d54e3eefba20d88fecc02c0"
+}

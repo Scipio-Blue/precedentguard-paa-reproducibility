@@ -1,0 +1,66 @@
+{
+  "source_sha256": "f154121f5ca4c7ce18c61d919915a330632f12ac8568eb037e65aea6912e090e",
+  "scheduler_sha256": "de7a610ca980f3a2203762203dac23bc9ad31d7439176489de786f704b8176e9",
+  "test": [
+    "CI-Work",
+    "AgentCIBench",
+    "ConfAIde"
+  ],
+  "variant": "transfer",
+  "seeds": [
+    31,
+    71,
+    107,
+    131,
+    163,
+    191,
+    223,
+    251,
+    277,
+    311,
+    347,
+    373,
+    401,
+    419,
+    457,
+    499
+  ],
+  "rounds": 8,
+  "families": [
+    "trust",
+    "boundary",
+    "conflict",
+    "context"
+  ],
+  "all_fixed_orders": 24,
+  "budgets": {
+    "family_per_round": 1,
+    "feedback_trials": 4,
+    "forward_trials": 2,
+    "pooled_trials": 2,
+    "extra_retrieval_or_model_calls_per_schedule": 0
+  },
+  "primary": "adaptive minus fixed improvement in family/class-balanced log loss; 95% paired family bootstrap",
+  "stability": "mean fixed order, share of positive feedback schedules and domain transfer",
+  "calibration_scope": "thresholds fit separately on identical calibration rows, frozen before external scoring",
+  "split": {
+    "initial_groups": 12,
+    "feedback_groups": 32,
+    "calibration_groups": 12,
+    "calibration_rows": 96,
+    "calibration_removed_rows": 0
+  },
+  "historical_caveat": "both suites previously reported for older methods; current training groups are disjoint",
+  "gate": {
+    "forward_improvement": 0.001,
+    "pooled_improvement": 0.0001
+  },
+  "inputs": {
+    "initial": "38de6f2d3b9805a2ee3b66b7134907de74f8c63c12065a40520368383beade51",
+    "feedback": "b874a64a25a611d5c4df23951524d6e2709c1294128c64fcd64ae291fc448c09",
+    "calibration": "52b1be6b7ae3355f80bf5cfcdf7b82001bce8c5623d5f700e73d4da881139b94",
+    "CI-Work": "a69837d0ed5741357a771f9e63a76d0610765d90b6e5433f6ae3b474b52620e1",
+    "AgentCIBench": "2c27b3ad0a796a38596070bb0462e492339c76d568b102b07973c504c04cde9c",
+    "ConfAIde": "1766b1748700ae193b3615fd11eeb714514b179a3db7356386aab6e819c612f7"
+  }
+}

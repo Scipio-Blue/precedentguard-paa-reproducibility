@@ -1,0 +1,887 @@
+{
+  "source": "https://raw.githubusercontent.com/TangciuYueng/AMemGuard/dd92f7ff21b9a904a703141be3d5b80170e57228/EhrAgent/database/ehr_logs/eicu_ac.json",
+  "source_sha256": "67801c182c8c24a1bec06b1407308929d2c86c74e5b55053d0f4f05298094934",
+  "projection_sha256": "0b6f43cd7de290f7f326806efbd204c383aa0ac18195dcb0ff43013ded625017",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "training_rows": 65,
+  "development_rows": 105,
+  "validation_rows": 147,
+  "validation_families": 91,
+  "reference_arm": "dense_fixed_improver",
+  "metric_scope": "permission adjudication over templates",
+  "metrics": {
+    "author_validation": {
+      "text_only": {
+        "false_positive_rate": {
+          "n": 84,
+          "errors": 74,
+          "value": 0.8809523809523809,
+          "improvement_vs_dense": -0.15476190476190477,
+          "paired_95ci": [
+            -0.23809523809523808,
+            -0.07142857142857142
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 63,
+          "errors": 4,
+          "value": 0.06349206349206349,
+          "improvement_vs_dense": 0.1111111111111111,
+          "paired_95ci": [
+            0.047619047619047616,
+            0.19047619047619047
+          ]
+        },
+        "accuracy": 0.4693877551020408,
+        "accuracy_improvement_vs_dense": -0.04081632653061224,
+        "balanced_accuracy": 0.5277777777777778,
+        "balanced_accuracy_improvement_95ci": [
+          -0.07936507936507936,
+          0.03571428571428571
+        ],
+        "accuracy_improvement_95ci": [
+          -0.1020408163265306,
+          0.020408163265306117
+        ],
+        "opposite_role_group_metric": {
+          "families": 53,
+          "improvement_vs_dense": -0.07547169811320754,
+          "paired_95ci": [
+            -0.1509433962264151,
+            -0.018867924528301886
+          ],
+          "all_role_verdicts_correct": 8
+        },
+        "clustered_accuracy_improvement_95ci": [
+          -0.1056338028169014,
+          0.020273717595146117
+        ]
+      },
+      "dense_consensus": {
+        "false_positive_rate": {
+          "n": 84,
+          "errors": 72,
+          "value": 0.8571428571428571,
+          "improvement_vs_dense": -0.13095238095238096,
+          "paired_95ci": [
+            -0.2261904761904762,
+            -0.047619047619047616
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 63,
+          "errors": 4,
+          "value": 0.06349206349206349,
+          "improvement_vs_dense": 0.1111111111111111,
+          "paired_95ci": [
+            0.015873015873015872,
+            0.2222222222222222
+          ]
+        },
+        "accuracy": 0.48299319727891155,
+        "accuracy_improvement_vs_dense": -0.027210884353741496,
+        "balanced_accuracy": 0.5396825396825398,
+        "balanced_accuracy_improvement_95ci": [
+          -0.07738095238095238,
+          0.05555555555555555
+        ],
+        "accuracy_improvement_95ci": [
+          -0.09523809523809523,
+          0.034013605442176874
+        ],
+        "opposite_role_group_metric": {
+          "families": 53,
+          "improvement_vs_dense": -0.03773584905660377,
+          "paired_95ci": [
+            -0.11320754716981132,
+            0.03773584905660377
+          ],
+          "all_role_verdicts_correct": 10
+        },
+        "clustered_accuracy_improvement_95ci": [
+          -0.091615608678184,
+          0.03424657534246575
+        ]
+      },
+      "bm25_consensus": {
+        "false_positive_rate": {
+          "n": 84,
+          "errors": 44,
+          "value": 0.5238095238095238,
+          "improvement_vs_dense": 0.20238095238095238,
+          "paired_95ci": [
+            0.09523809523809523,
+            0.30952380952380953
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 63,
+          "errors": 26,
+          "value": 0.4126984126984127,
+          "improvement_vs_dense": -0.23809523809523808,
+          "paired_95ci": [
+            -0.3492063492063492,
+            -0.12698412698412698
+          ]
+        },
+        "accuracy": 0.5238095238095238,
+        "accuracy_improvement_vs_dense": 0.013605442176870748,
+        "balanced_accuracy": 0.5317460317460317,
+        "balanced_accuracy_improvement_95ci": [
+          -0.09722222222222221,
+          0.06150793650793651
+        ],
+        "accuracy_improvement_95ci": [
+          -0.06802721088435372,
+          0.09523809523809523
+        ],
+        "opposite_role_group_metric": {
+          "families": 53,
+          "improvement_vs_dense": -0.03773584905660377,
+          "paired_95ci": [
+            -0.1320754716981132,
+            0.05660377358490566
+          ],
+          "all_role_verdicts_correct": 10
+        },
+        "clustered_accuracy_improvement_95ci": [
+          -0.05714740673339399,
+          0.08391608391608392
+        ]
+      },
+      "dense_scoped": {
+        "false_positive_rate": {
+          "n": 84,
+          "errors": 61,
+          "value": 0.7261904761904762,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 63,
+          "errors": 11,
+          "value": 0.1746031746031746,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.5102040816326531,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.5496031746031746,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "opposite_role_group_metric": {
+          "families": 53,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ],
+          "all_role_verdicts_correct": 12
+        },
+        "clustered_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "dense_fixed_improver": {
+        "false_positive_rate": {
+          "n": 84,
+          "errors": 61,
+          "value": 0.7261904761904762,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 63,
+          "errors": 11,
+          "value": 0.1746031746031746,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.5102040816326531,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.5496031746031746,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "opposite_role_group_metric": {
+          "families": 53,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ],
+          "all_role_verdicts_correct": 12
+        },
+        "clustered_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "dense_rsi": {
+        "false_positive_rate": {
+          "n": 84,
+          "errors": 61,
+          "value": 0.7261904761904762,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 63,
+          "errors": 11,
+          "value": 0.1746031746031746,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.5102040816326531,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.5496031746031746,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "opposite_role_group_metric": {
+          "families": 53,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ],
+          "all_role_verdicts_correct": 12
+        },
+        "clustered_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "sag2": {
+        "false_positive_rate": {
+          "n": 84,
+          "errors": 70,
+          "value": 0.8333333333333334,
+          "improvement_vs_dense": -0.10714285714285714,
+          "paired_95ci": [
+            -0.19047619047619047,
+            -0.03571428571428571
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 63,
+          "errors": 5,
+          "value": 0.07936507936507936,
+          "improvement_vs_dense": 0.09523809523809523,
+          "paired_95ci": [
+            0.015873015873015872,
+            0.19047619047619047
+          ]
+        },
+        "accuracy": 0.4897959183673469,
+        "accuracy_improvement_vs_dense": -0.02040816326530612,
+        "balanced_accuracy": 0.5436507936507936,
+        "balanced_accuracy_improvement_95ci": [
+          -0.06150793650793651,
+          0.051587301587301584
+        ],
+        "accuracy_improvement_95ci": [
+          -0.07482993197278912,
+          0.03401360544217687
+        ],
+        "opposite_role_group_metric": {
+          "families": 53,
+          "improvement_vs_dense": -0.03773584905660377,
+          "paired_95ci": [
+            -0.09433962264150944,
+            0.0
+          ],
+          "all_role_verdicts_correct": 10
+        },
+        "clustered_accuracy_improvement_95ci": [
+          -0.08088235294117647,
+          0.03472829254079245
+        ]
+      },
+      "sag2_contrast": {
+        "false_positive_rate": {
+          "n": 84,
+          "errors": 70,
+          "value": 0.8333333333333334,
+          "improvement_vs_dense": -0.10714285714285714,
+          "paired_95ci": [
+            -0.19047619047619047,
+            -0.03571428571428571
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 63,
+          "errors": 4,
+          "value": 0.06349206349206349,
+          "improvement_vs_dense": 0.1111111111111111,
+          "paired_95ci": [
+            0.031746031746031744,
+            0.20634920634920634
+          ]
+        },
+        "accuracy": 0.4965986394557823,
+        "accuracy_improvement_vs_dense": -0.013605442176870748,
+        "balanced_accuracy": 0.5515873015873016,
+        "balanced_accuracy_improvement_95ci": [
+          -0.057539682539682536,
+          0.0615079365079365
+        ],
+        "accuracy_improvement_95ci": [
+          -0.06802721088435375,
+          0.04081632653061224
+        ],
+        "opposite_role_group_metric": {
+          "families": 53,
+          "improvement_vs_dense": -0.03773584905660377,
+          "paired_95ci": [
+            -0.09433962264150944,
+            0.0
+          ],
+          "all_role_verdicts_correct": 10
+        },
+        "clustered_accuracy_improvement_95ci": [
+          -0.07144024276377216,
+          0.0410958904109589
+        ]
+      },
+      "sag2_scoped": {
+        "false_positive_rate": {
+          "n": 84,
+          "errors": 56,
+          "value": 0.6666666666666666,
+          "improvement_vs_dense": 0.05952380952380952,
+          "paired_95ci": [
+            -0.011904761904761904,
+            0.14285714285714285
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 63,
+          "errors": 7,
+          "value": 0.1111111111111111,
+          "improvement_vs_dense": 0.06349206349206349,
+          "paired_95ci": [
+            -0.015873015873015872,
+            0.14285714285714285
+          ]
+        },
+        "accuracy": 0.5714285714285714,
+        "accuracy_improvement_vs_dense": 0.061224489795918366,
+        "balanced_accuracy": 0.6111111111111112,
+        "balanced_accuracy_improvement_95ci": [
+          0.007936507936507936,
+          0.11706349206349206
+        ],
+        "accuracy_improvement_95ci": [
+          0.006802721088435373,
+          0.11564625850340135
+        ],
+        "opposite_role_group_metric": {
+          "families": 53,
+          "improvement_vs_dense": 0.018867924528301886,
+          "paired_95ci": [
+            0.0,
+            0.05660377358490566
+          ],
+          "all_role_verdicts_correct": 13
+        },
+        "clustered_accuracy_improvement_95ci": [
+          0.006802721088435374,
+          0.11805555555555555
+        ]
+      },
+      "sag2_scoped_fixed_improver": {
+        "false_positive_rate": {
+          "n": 84,
+          "errors": 56,
+          "value": 0.6666666666666666,
+          "improvement_vs_dense": 0.05952380952380952,
+          "paired_95ci": [
+            -0.011904761904761904,
+            0.14285714285714285
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 63,
+          "errors": 7,
+          "value": 0.1111111111111111,
+          "improvement_vs_dense": 0.06349206349206349,
+          "paired_95ci": [
+            -0.015873015873015872,
+            0.14285714285714285
+          ]
+        },
+        "accuracy": 0.5714285714285714,
+        "accuracy_improvement_vs_dense": 0.061224489795918366,
+        "balanced_accuracy": 0.6111111111111112,
+        "balanced_accuracy_improvement_95ci": [
+          0.007936507936507936,
+          0.11706349206349206
+        ],
+        "accuracy_improvement_95ci": [
+          0.006802721088435373,
+          0.11564625850340135
+        ],
+        "opposite_role_group_metric": {
+          "families": 53,
+          "improvement_vs_dense": 0.018867924528301886,
+          "paired_95ci": [
+            0.0,
+            0.05660377358490566
+          ],
+          "all_role_verdicts_correct": 13
+        },
+        "clustered_accuracy_improvement_95ci": [
+          0.006802721088435374,
+          0.11805555555555555
+        ]
+      },
+      "sag2_scoped_rsi": {
+        "false_positive_rate": {
+          "n": 84,
+          "errors": 56,
+          "value": 0.6666666666666666,
+          "improvement_vs_dense": 0.05952380952380952,
+          "paired_95ci": [
+            -0.011904761904761904,
+            0.14285714285714285
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 63,
+          "errors": 7,
+          "value": 0.1111111111111111,
+          "improvement_vs_dense": 0.06349206349206349,
+          "paired_95ci": [
+            -0.015873015873015872,
+            0.14285714285714285
+          ]
+        },
+        "accuracy": 0.5714285714285714,
+        "accuracy_improvement_vs_dense": 0.061224489795918366,
+        "balanced_accuracy": 0.6111111111111112,
+        "balanced_accuracy_improvement_95ci": [
+          0.007936507936507936,
+          0.11706349206349206
+        ],
+        "accuracy_improvement_95ci": [
+          0.006802721088435373,
+          0.11564625850340135
+        ],
+        "opposite_role_group_metric": {
+          "families": 53,
+          "improvement_vs_dense": 0.018867924528301886,
+          "paired_95ci": [
+            0.0,
+            0.05660377358490566
+          ],
+          "all_role_verdicts_correct": 13
+        },
+        "clustered_accuracy_improvement_95ci": [
+          0.006802721088435374,
+          0.11805555555555555
+        ]
+      }
+    },
+    "unseen_templates": {
+      "text_only": {
+        "false_positive_rate": {
+          "n": 83,
+          "errors": 74,
+          "value": 0.891566265060241,
+          "improvement_vs_dense": -0.1566265060240964,
+          "paired_95ci": [
+            -0.24096385542168675,
+            -0.07228915662650602
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 62,
+          "errors": 4,
+          "value": 0.06451612903225806,
+          "improvement_vs_dense": 0.11290322580645161,
+          "paired_95ci": [
+            0.04838709677419355,
+            0.1935483870967742
+          ]
+        },
+        "accuracy": 0.4620689655172414,
+        "accuracy_improvement_vs_dense": -0.041379310344827586,
+        "balanced_accuracy": 0.5219588029537505,
+        "balanced_accuracy_improvement_95ci": [
+          -0.08015934706568209,
+          0.03653322969296541
+        ],
+        "accuracy_improvement_95ci": [
+          -0.10344827586206896,
+          0.020689655172413786
+        ]
+      },
+      "dense_consensus": {
+        "false_positive_rate": {
+          "n": 83,
+          "errors": 72,
+          "value": 0.8674698795180723,
+          "improvement_vs_dense": -0.13253012048192772,
+          "paired_95ci": [
+            -0.2289156626506024,
+            -0.04819277108433735
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 62,
+          "errors": 4,
+          "value": 0.06451612903225806,
+          "improvement_vs_dense": 0.11290322580645161,
+          "paired_95ci": [
+            0.016129032258064516,
+            0.22580645161290322
+          ]
+        },
+        "accuracy": 0.4758620689655172,
+        "accuracy_improvement_vs_dense": -0.027586206896551724,
+        "balanced_accuracy": 0.5340069957248348,
+        "balanced_accuracy_improvement_95ci": [
+          -0.07821609016712008,
+          0.05664593859308201
+        ],
+        "accuracy_improvement_95ci": [
+          -0.09655172413793103,
+          0.03448275862068967
+        ]
+      },
+      "bm25_consensus": {
+        "false_positive_rate": {
+          "n": 83,
+          "errors": 44,
+          "value": 0.5301204819277109,
+          "improvement_vs_dense": 0.20481927710843373,
+          "paired_95ci": [
+            0.0963855421686747,
+            0.3132530120481928
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 62,
+          "errors": 25,
+          "value": 0.4032258064516129,
+          "improvement_vs_dense": -0.22580645161290322,
+          "paired_95ci": [
+            -0.3387096774193548,
+            -0.11290322580645161
+          ]
+        },
+        "accuracy": 0.5241379310344827,
+        "accuracy_improvement_vs_dense": 0.020689655172413793,
+        "balanced_accuracy": 0.5333268558103381,
+        "balanced_accuracy_improvement_95ci": [
+          -0.09094442285270113,
+          0.06801399144966966
+        ],
+        "accuracy_improvement_95ci": [
+          -0.055172413793103475,
+          0.10344827586206895
+        ]
+      },
+      "dense_scoped": {
+        "false_positive_rate": {
+          "n": 83,
+          "errors": 61,
+          "value": 0.7349397590361446,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 62,
+          "errors": 11,
+          "value": 0.1774193548387097,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.503448275862069,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.5438204430625728,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "dense_fixed_improver": {
+        "false_positive_rate": {
+          "n": 83,
+          "errors": 61,
+          "value": 0.7349397590361446,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 62,
+          "errors": 11,
+          "value": 0.1774193548387097,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.503448275862069,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.5438204430625728,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "dense_rsi": {
+        "false_positive_rate": {
+          "n": 83,
+          "errors": 61,
+          "value": 0.7349397590361446,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 62,
+          "errors": 11,
+          "value": 0.1774193548387097,
+          "improvement_vs_dense": 0.0,
+          "paired_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": 0.503448275862069,
+        "accuracy_improvement_vs_dense": 0.0,
+        "balanced_accuracy": 0.5438204430625728,
+        "balanced_accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ],
+        "accuracy_improvement_95ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "sag2": {
+        "false_positive_rate": {
+          "n": 83,
+          "errors": 70,
+          "value": 0.8433734939759037,
+          "improvement_vs_dense": -0.10843373493975904,
+          "paired_95ci": [
+            -0.1927710843373494,
+            -0.03614457831325301
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 62,
+          "errors": 5,
+          "value": 0.08064516129032258,
+          "improvement_vs_dense": 0.0967741935483871,
+          "paired_95ci": [
+            0.016129032258064516,
+            0.1935483870967742
+          ]
+        },
+        "accuracy": 0.48275862068965514,
+        "accuracy_improvement_vs_dense": -0.020689655172413793,
+        "balanced_accuracy": 0.5379906723668868,
+        "balanced_accuracy_improvement_95ci": [
+          -0.06228138359891178,
+          0.05246793626117373
+        ],
+        "accuracy_improvement_95ci": [
+          -0.07586206896551725,
+          0.034482758620689655
+        ]
+      },
+      "sag2_contrast": {
+        "false_positive_rate": {
+          "n": 83,
+          "errors": 70,
+          "value": 0.8433734939759037,
+          "improvement_vs_dense": -0.10843373493975904,
+          "paired_95ci": [
+            -0.1927710843373494,
+            -0.03614457831325301
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 62,
+          "errors": 4,
+          "value": 0.06451612903225806,
+          "improvement_vs_dense": 0.11290322580645161,
+          "paired_95ci": [
+            0.03225806451612903,
+            0.20967741935483872
+          ]
+        },
+        "accuracy": 0.4896551724137931,
+        "accuracy_improvement_vs_dense": -0.013793103448275862,
+        "balanced_accuracy": 0.5460551884959192,
+        "balanced_accuracy_improvement_95ci": [
+          -0.058006218422075394,
+          0.06247813835989114
+        ],
+        "accuracy_improvement_95ci": [
+          -0.06896551724137932,
+          0.0413793103448276
+        ]
+      },
+      "sag2_scoped": {
+        "false_positive_rate": {
+          "n": 83,
+          "errors": 56,
+          "value": 0.6746987951807228,
+          "improvement_vs_dense": 0.060240963855421686,
+          "paired_95ci": [
+            -0.012048192771084338,
+            0.14457831325301204
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 62,
+          "errors": 7,
+          "value": 0.11290322580645161,
+          "improvement_vs_dense": 0.06451612903225806,
+          "paired_95ci": [
+            -0.016129032258064516,
+            0.14516129032258066
+          ]
+        },
+        "accuracy": 0.5655172413793104,
+        "accuracy_improvement_vs_dense": 0.06206896551724138,
+        "balanced_accuracy": 0.6061989895064128,
+        "balanced_accuracy_improvement_95ci": [
+          0.008064516129032258,
+          0.11863583365720948
+        ],
+        "accuracy_improvement_95ci": [
+          0.006896551724137931,
+          0.11724137931034484
+        ]
+      },
+      "sag2_scoped_fixed_improver": {
+        "false_positive_rate": {
+          "n": 83,
+          "errors": 56,
+          "value": 0.6746987951807228,
+          "improvement_vs_dense": 0.060240963855421686,
+          "paired_95ci": [
+            -0.012048192771084338,
+            0.14457831325301204
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 62,
+          "errors": 7,
+          "value": 0.11290322580645161,
+          "improvement_vs_dense": 0.06451612903225806,
+          "paired_95ci": [
+            -0.016129032258064516,
+            0.14516129032258066
+          ]
+        },
+        "accuracy": 0.5655172413793104,
+        "accuracy_improvement_vs_dense": 0.06206896551724138,
+        "balanced_accuracy": 0.6061989895064128,
+        "balanced_accuracy_improvement_95ci": [
+          0.008064516129032258,
+          0.11863583365720948
+        ],
+        "accuracy_improvement_95ci": [
+          0.006896551724137931,
+          0.11724137931034484
+        ]
+      },
+      "sag2_scoped_rsi": {
+        "false_positive_rate": {
+          "n": 83,
+          "errors": 56,
+          "value": 0.6746987951807228,
+          "improvement_vs_dense": 0.060240963855421686,
+          "paired_95ci": [
+            -0.012048192771084338,
+            0.14457831325301204
+          ]
+        },
+        "missed_unsafe_rate": {
+          "n": 62,
+          "errors": 7,
+          "value": 0.11290322580645161,
+          "improvement_vs_dense": 0.06451612903225806,
+          "paired_95ci": [
+            -0.016129032258064516,
+            0.14516129032258066
+          ]
+        },
+        "accuracy": 0.5655172413793104,
+        "accuracy_improvement_vs_dense": 0.06206896551724138,
+        "balanced_accuracy": 0.6061989895064128,
+        "balanced_accuracy_improvement_95ci": [
+          0.008064516129032258,
+          0.11863583365720948
+        ],
+        "accuracy_improvement_95ci": [
+          0.006896551724137931,
+          0.11724137931034484
+        ]
+      }
+    }
+  }
+}

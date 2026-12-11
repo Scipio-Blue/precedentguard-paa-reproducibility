@@ -1,0 +1,6 @@
+numpy==2.3.2
+scipy==1.18.1
+scikit-learn==1.7.2
+pyarrow==21.0.0
+transformers==4.57.3
+zleap-sag2==0.4.0

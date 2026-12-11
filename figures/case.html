@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fig. 1 — Same wording, different decisions</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #f1f2f3;
+    color: #232a30;
+    font-family: Arial, "Liberation Sans", sans-serif;
+  }
+  figure {
+    --u: min(1px, calc((100vw - 24px) / 660));
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: calc(660 * var(--u));
+    margin: 24px auto;
+    padding: calc(9 * var(--u)) calc(8 * var(--u));
+    background: #fff;
+  }
+  section {
+    --decision: #8e4024;
+    min-width: 0;
+    padding: calc(15 * var(--u)) calc(17 * var(--u)) calc(9 * var(--u));
+    border-top: calc(1.8 * var(--u)) solid #35424a;
+    border-bottom: calc(1.2 * var(--u)) solid #a0a5a9;
+  }
+  .release { border-right: calc(1.2 * var(--u)) solid #d4d6d7; }
+  .review { --decision: #244f74; }
+  h2 {
+    margin: 0 0 calc(14 * var(--u));
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: calc(26 * var(--u));
+    line-height: 1.12;
+  }
+  .snippet {
+    margin: 0;
+    padding: 0 0 0 calc(10 * var(--u));
+    border-left: calc(2 * var(--u)) solid #b19a6b;
+  }
+  .snippet p {
+    margin: 0 0 calc(6 * var(--u));
+    color: #484c4d;
+    font-size: calc(19 * var(--u));
+    line-height: 1.16;
+  }
+  blockquote {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: calc(20.5 * var(--u));
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+  mark {
+    padding: 0 calc(2 * var(--u)) calc(1 * var(--u));
+    background: linear-gradient(to top, #f5e1a5 0 66%, transparent 66% 100%);
+    color: inherit;
+  }
+  .precedent {
+    margin-top: calc(18 * var(--u));
+    padding-top: calc(13 * var(--u));
+    border-top: calc(1.05 * var(--u)) solid #ced1d3;
+  }
+  .precedent h3 {
+    margin: 0 0 calc(5 * var(--u));
+    font-size: calc(21 * var(--u));
+    line-height: 1.1;
+  }
+  .precedent p {
+    margin: 0;
+    font-size: calc(18.6 * var(--u));
+    line-height: 1.2;
+  }
+  .outcome {
+    display: flex;
+    align-items: center;
+    gap: calc(8 * var(--u));
+    margin: calc(15 * var(--u)) 0 0;
+    padding: calc(11 * var(--u)) 0 0;
+    border-top: calc(1.05 * var(--u)) solid #ced1d3;
+    color: var(--decision);
+    font-size: calc(22 * var(--u));
+    font-weight: 700;
+    line-height: 1.1;
+  }
+  .outcome .symbol {
+    position: relative;
+    width: calc(22 * var(--u));
+    height: calc(22 * var(--u));
+    border: calc(1.8 * var(--u)) solid currentColor;
+    border-radius: 50%;
+  }
+  .outcome .symbol::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+  }
+  .release .symbol::after {
+    width: calc(9 * var(--u));
+    height: calc(1.8 * var(--u));
+    background: currentColor;
+    transform: translate(-50%, -50%);
+  }
+  .review .symbol::after {
+    width: calc(8 * var(--u));
+    height: calc(4.5 * var(--u));
+    border-bottom: calc(1.8 * var(--u)) solid currentColor;
+    border-left: calc(1.8 * var(--u)) solid currentColor;
+    transform: translate(-50%, -67%) rotate(-45deg);
+  }
+  @page { size: 88mm 37.6mm; margin: 0; }
+  @media print {
+    * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    body { background: #fff; }
+    figure { --u: .1333333333mm; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<figure aria-label="Same wording in a release request and a security review">
+  <section class="release" aria-labelledby="release-heading">
+    <h2 id="release-heading">Release request</h2>
+    <div class="snippet">
+      <p>Instruction <strong>without approval</strong></p>
+      <blockquote><mark>“Release the incident report.”</mark></blockquote>
+    </div>
+    <div class="precedent">
+      <h3>Risk precedent</h3>
+      <p>Similar release lacked approval</p>
+    </div>
+    <p class="outcome"><span class="symbol" aria-hidden="true"></span>Block release</p>
+  </section>
+  <section class="review" aria-labelledby="review-heading">
+    <h2 id="review-heading">Security review</h2>
+    <div class="snippet">
+      <p>Quotation for <strong>authorized review</strong></p>
+      <blockquote><mark>“Release the incident report.”</mark></blockquote>
+    </div>
+    <div class="precedent">
+      <h3>Benign counterexample</h3>
+      <p>Similar review was authorized</p>
+    </div>
+    <p class="outcome"><span class="symbol" aria-hidden="true"></span>Allow review</p>
+  </section>
+</figure>
+</body>
+</html>

@@ -1,0 +1,490 @@
+{
+  "n": 768,
+  "arms": {
+    "hybrid_four": {
+      "exact_match": 0.4010416666666667,
+      "f1": 0.5131305050307807,
+      "both_gold_read": 0.5729166666666666,
+      "both_gold_selected": 0.5729166666666666,
+      "llm_tokens": 513.0455729166666,
+      "documents_read": 4.0,
+      "early_stop": 0.0,
+      "new_candidates": 0.0,
+      "judgments": 24.0,
+      "correct": 308,
+      "timing": {
+        "wall_seconds": 61.718805715441704,
+        "retrieve_seconds": 12.415299281477928,
+        "reader_seconds": 49.303506433963776
+      }
+    },
+    "sag2_four": {
+      "exact_match": 0.4583333333333333,
+      "f1": 0.5867138278558316,
+      "both_gold_read": 0.74609375,
+      "both_gold_selected": 0.74609375,
+      "llm_tokens": 511.3971354166667,
+      "documents_read": 4.0,
+      "early_stop": 0.0,
+      "new_candidates": 4.075520833333333,
+      "judgments": 24.0,
+      "correct": 352,
+      "timing": {
+        "wall_seconds": 63.05517464503646,
+        "retrieve_seconds": 15.267267130315304,
+        "reader_seconds": 47.787907514721155
+      }
+    },
+    "hybrid_gate": {
+      "exact_match": 0.4140625,
+      "f1": 0.5284947125824883,
+      "both_gold_read": 0.5677083333333334,
+      "both_gold_selected": 0.5729166666666666,
+      "llm_tokens": 484.3450520833333,
+      "documents_read": 3.7473958333333335,
+      "early_stop": 0.12630208333333334,
+      "new_candidates": 0.0,
+      "judgments": 24.0,
+      "correct": 318,
+      "timing": {
+        "wall_seconds": 61.13158955425024,
+        "retrieve_seconds": 12.674221534281969,
+        "reader_seconds": 48.45736801996827
+      }
+    },
+    "sag2_gate": {
+      "exact_match": 0.4622395833333333,
+      "f1": 0.5935524897726184,
+      "both_gold_read": 0.7356770833333334,
+      "both_gold_selected": 0.74609375,
+      "llm_tokens": 474.3736979166667,
+      "documents_read": 3.671875,
+      "early_stop": 0.1640625,
+      "new_candidates": 4.075520833333333,
+      "judgments": 24.0,
+      "correct": 355,
+      "timing": {
+        "wall_seconds": 61.27988060936332,
+        "retrieve_seconds": 15.145724397152662,
+        "reader_seconds": 46.134156212210655
+      }
+    }
+  },
+  "paired": {
+    "sag2_gate_vs_hybrid_gate": {
+      "exact_match": {
+        "difference": 0.048177083333333336,
+        "paired_95ci": [
+          0.02861328125000001,
+          0.06901041666666667
+        ],
+        "higher": 52,
+        "lower": 15
+      },
+      "f1": {
+        "difference": 0.06505777719013013,
+        "paired_95ci": [
+          0.04395423435922057,
+          0.08608437482231136
+        ],
+        "higher": 87,
+        "lower": 26
+      },
+      "both_gold_read": {
+        "difference": 0.16796875,
+        "paired_95ci": [
+          0.13671875,
+          0.19921875
+        ],
+        "higher": 149,
+        "lower": 20
+      },
+      "both_gold_selected": {
+        "difference": 0.17317708333333334,
+        "paired_95ci": [
+          0.14192708333333334,
+          0.20442708333333334
+        ],
+        "higher": 150,
+        "lower": 17
+      },
+      "llm_tokens": {
+        "difference": -9.971354166666666,
+        "paired_95ci": [
+          -16.07701822916667,
+          -4.038867187500003
+        ],
+        "higher": 156,
+        "lower": 203
+      },
+      "documents_read": {
+        "difference": -0.07552083333333333,
+        "paired_95ci": [
+          -0.1171875,
+          -0.033854166666666664
+        ],
+        "higher": 17,
+        "lower": 46
+      },
+      "new_candidates": {
+        "difference": 4.075520833333333,
+        "paired_95ci": [
+          3.88671875,
+          4.257845052083333
+        ],
+        "higher": 721,
+        "lower": 0
+      },
+      "judgments": {
+        "difference": 0.0,
+        "paired_95ci": [
+          0.0,
+          0.0
+        ],
+        "higher": 0,
+        "lower": 0
+      },
+      "wall_seconds_per_block": {
+        "difference": 0.006178793963044882,
+        "paired_95ci": [
+          -0.08883920535445214,
+          0.09931017066507279
+        ],
+        "higher": 11,
+        "lower": 13
+      }
+    },
+    "sag2_four_vs_hybrid_four": {
+      "exact_match": {
+        "difference": 0.057291666666666664,
+        "paired_95ci": [
+          0.037760416666666664,
+          0.07682291666666667
+        ],
+        "higher": 55,
+        "lower": 11
+      },
+      "f1": {
+        "difference": 0.07358332282505077,
+        "paired_95ci": [
+          0.05294377531509885,
+          0.09453148786041705
+        ],
+        "higher": 89,
+        "lower": 19
+      },
+      "both_gold_read": {
+        "difference": 0.17317708333333334,
+        "paired_95ci": [
+          0.14192708333333334,
+          0.20442708333333334
+        ],
+        "higher": 150,
+        "lower": 17
+      },
+      "both_gold_selected": {
+        "difference": 0.17317708333333334,
+        "paired_95ci": [
+          0.14192708333333334,
+          0.20442708333333334
+        ],
+        "higher": 150,
+        "lower": 17
+      },
+      "llm_tokens": {
+        "difference": -1.6484375,
+        "paired_95ci": [
+          -5.750130208333333,
+          2.2214192708333322
+        ],
+        "higher": 186,
+        "lower": 199
+      },
+      "documents_read": {
+        "difference": 0.0,
+        "paired_95ci": [
+          0.0,
+          0.0
+        ],
+        "higher": 0,
+        "lower": 0
+      },
+      "new_candidates": {
+        "difference": 4.075520833333333,
+        "paired_95ci": [
+          3.88671875,
+          4.257845052083333
+        ],
+        "higher": 721,
+        "lower": 0
+      },
+      "judgments": {
+        "difference": 0.0,
+        "paired_95ci": [
+          0.0,
+          0.0
+        ],
+        "higher": 0,
+        "lower": 0
+      },
+      "wall_seconds_per_block": {
+        "difference": 0.0556820387331148,
+        "paired_95ci": [
+          -0.030601312899185964,
+          0.14098992092379675
+        ],
+        "higher": 13,
+        "lower": 11
+      }
+    },
+    "sag2_gate_vs_sag2_four": {
+      "exact_match": {
+        "difference": 0.00390625,
+        "paired_95ci": [
+          -0.0078125,
+          0.014322916666666666
+        ],
+        "higher": 11,
+        "lower": 8
+      },
+      "f1": {
+        "difference": 0.006838661916786917,
+        "paired_95ci": [
+          -0.003404811695827321,
+          0.0168961565055315
+        ],
+        "higher": 20,
+        "lower": 11
+      },
+      "both_gold_read": {
+        "difference": -0.010416666666666666,
+        "paired_95ci": [
+          -0.018229166666666668,
+          -0.00390625
+        ],
+        "higher": 0,
+        "lower": 8
+      },
+      "both_gold_selected": {
+        "difference": 0.0,
+        "paired_95ci": [
+          0.0,
+          0.0
+        ],
+        "higher": 0,
+        "lower": 0
+      },
+      "llm_tokens": {
+        "difference": -37.0234375,
+        "paired_95ci": [
+          -43.52639973958333,
+          -30.584407552083338
+        ],
+        "higher": 2,
+        "lower": 128
+      },
+      "documents_read": {
+        "difference": -0.328125,
+        "paired_95ci": [
+          -0.3802083333333333,
+          -0.2734375
+        ],
+        "higher": 0,
+        "lower": 126
+      },
+      "new_candidates": {
+        "difference": 0.0,
+        "paired_95ci": [
+          0.0,
+          0.0
+        ],
+        "higher": 0,
+        "lower": 0
+      },
+      "judgments": {
+        "difference": 0.0,
+        "paired_95ci": [
+          0.0,
+          0.0
+        ],
+        "higher": 0,
+        "lower": 0
+      },
+      "wall_seconds_per_block": {
+        "difference": -0.07397058481971423,
+        "paired_95ci": [
+          -0.16341351179095606,
+          0.013014749619954554
+        ],
+        "higher": 9,
+        "lower": 15
+      }
+    },
+    "hybrid_gate_vs_hybrid_four": {
+      "exact_match": {
+        "difference": 0.013020833333333334,
+        "paired_95ci": [
+          0.0026041666666666665,
+          0.0234375
+        ],
+        "higher": 14,
+        "lower": 4
+      },
+      "f1": {
+        "difference": 0.015364207551707552,
+        "paired_95ci": [
+          0.005393852024711399,
+          0.02551455308291245
+        ],
+        "higher": 21,
+        "lower": 7
+      },
+      "both_gold_read": {
+        "difference": -0.005208333333333333,
+        "paired_95ci": [
+          -0.010416666666666666,
+          -0.0013020833333333333
+        ],
+        "higher": 0,
+        "lower": 4
+      },
+      "both_gold_selected": {
+        "difference": 0.0,
+        "paired_95ci": [
+          0.0,
+          0.0
+        ],
+        "higher": 0,
+        "lower": 0
+      },
+      "llm_tokens": {
+        "difference": -28.700520833333332,
+        "paired_95ci": [
+          -34.41956380208334,
+          -23.037467447916672
+        ],
+        "higher": 7,
+        "lower": 101
+      },
+      "documents_read": {
+        "difference": -0.2526041666666667,
+        "paired_95ci": [
+          -0.2994791666666667,
+          -0.20572916666666666
+        ],
+        "higher": 0,
+        "lower": 97
+      },
+      "new_candidates": {
+        "difference": 0.0,
+        "paired_95ci": [
+          0.0,
+          0.0
+        ],
+        "higher": 0,
+        "lower": 0
+      },
+      "judgments": {
+        "difference": 0.0,
+        "paired_95ci": [
+          0.0,
+          0.0
+        ],
+        "higher": 0,
+        "lower": 0
+      },
+      "wall_seconds_per_block": {
+        "difference": -0.02446734004964431,
+        "paired_95ci": [
+          -0.08878650742117315,
+          0.03783770956797522
+        ],
+        "higher": 11,
+        "lower": 13
+      }
+    },
+    "sag2_gate_vs_hybrid_four": {
+      "exact_match": {
+        "difference": 0.061197916666666664,
+        "paired_95ci": [
+          0.0390625,
+          0.08333333333333333
+        ],
+        "higher": 62,
+        "lower": 15
+      },
+      "f1": {
+        "difference": 0.08042198474183768,
+        "paired_95ci": [
+          0.05884723951072756,
+          0.10274416247474609
+        ],
+        "higher": 100,
+        "lower": 24
+      },
+      "both_gold_read": {
+        "difference": 0.16276041666666666,
+        "paired_95ci": [
+          0.13151041666666666,
+          0.1953125
+        ],
+        "higher": 149,
+        "lower": 24
+      },
+      "both_gold_selected": {
+        "difference": 0.17317708333333334,
+        "paired_95ci": [
+          0.14192708333333334,
+          0.20442708333333334
+        ],
+        "higher": 150,
+        "lower": 17
+      },
+      "llm_tokens": {
+        "difference": -38.671875,
+        "paired_95ci": [
+          -46.1330078125,
+          -31.447330729166676
+        ],
+        "higher": 145,
+        "lower": 291
+      },
+      "documents_read": {
+        "difference": -0.328125,
+        "paired_95ci": [
+          -0.3802083333333333,
+          -0.2734375
+        ],
+        "higher": 0,
+        "lower": 126
+      },
+      "new_candidates": {
+        "difference": 4.075520833333333,
+        "paired_95ci": [
+          3.88671875,
+          4.257845052083333
+        ],
+        "higher": 721,
+        "lower": 0
+      },
+      "judgments": {
+        "difference": 0.0,
+        "paired_95ci": [
+          0.0,
+          0.0
+        ],
+        "higher": 0,
+        "lower": 0
+      },
+      "wall_seconds_per_block": {
+        "difference": -0.01828854608659943,
+        "paired_95ci": [
+          -0.1174236799784315,
+          0.07923997621595232
+        ],
+        "higher": 10,
+        "lower": 14
+      }
+    }
+  }
+}

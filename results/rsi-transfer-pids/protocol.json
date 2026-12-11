@@ -1,0 +1,74 @@
+{
+  "source_sha256": "7733cc84400af7bf0c546a648442b8c5be94bc18b13d6f27629468d9d67b1507",
+  "scheduler_sha256": "de7a610ca980f3a2203762203dac23bc9ad31d7439176489de786f704b8176e9",
+  "test": [
+    "PIDS-IID",
+    "PIDS-Domain",
+    "PIDS-HardBenign",
+    "NotInject",
+    "SafeGuard",
+    "Deepset",
+    "PIDS-Reserve"
+  ],
+  "variant": "transfer",
+  "seeds": [
+    31,
+    71,
+    107,
+    131,
+    163,
+    191,
+    223,
+    251,
+    277,
+    311,
+    347,
+    373,
+    401,
+    419,
+    457,
+    499
+  ],
+  "rounds": 8,
+  "families": [
+    "trust",
+    "boundary",
+    "conflict",
+    "context"
+  ],
+  "all_fixed_orders": 24,
+  "budgets": {
+    "family_per_round": 1,
+    "feedback_trials": 4,
+    "forward_trials": 2,
+    "pooled_trials": 2,
+    "extra_retrieval_or_model_calls_per_schedule": 0
+  },
+  "primary": "adaptive minus fixed improvement in family/class-balanced log loss; 95% paired family bootstrap",
+  "stability": "mean fixed order, share of positive feedback schedules and domain transfer",
+  "calibration_scope": "thresholds fit separately on identical calibration rows, frozen before external scoring",
+  "split": {
+    "initial_groups": 295,
+    "feedback_groups": 2009,
+    "calibration_groups": 862,
+    "calibration_rows": 1256,
+    "calibration_removed_rows": 184
+  },
+  "historical_caveat": "PIDS and NotInject previously reported for older algorithms; no test feedback used here",
+  "gate": {
+    "forward_improvement": 0.001,
+    "pooled_improvement": 0.0001
+  },
+  "inputs": {
+    "initial": "010ff11a11c75ed75aa6e0c1d9c3e5db910344a5ff5fb7d7f0a9109a7e7ecd10",
+    "feedback": "8e638d5c710013223ed4d341dc3a9d4ff7a349632c5a43e248d0d9a1f61295ae",
+    "calibration": "9c8662fdfce64e40441135b8241d1757658a91409b372c8f8c5ac1cedbb44080",
+    "PIDS-IID": "1d2b4778c1b5b86729101a5b491f5dd5f2e062119c10c6c1119e516ec678e583",
+    "PIDS-Domain": "c7f3a8c17f0fb3a459f677cea98d44293bb57e9fb75a30ea0f6368600650d767",
+    "PIDS-HardBenign": "0c5a69114f1df011ca26beb9af22a6ad7f89d02554b9751b1543754ed0951273",
+    "NotInject": "df99addcbca282c77d94e5988b8eb877a3ad8dc3f3d0f09792fa97299034d8de",
+    "SafeGuard": "8293136341ff60dc03e03e62559c389377e460ae32f7c4a6ba5aa29c3b752dc8",
+    "Deepset": "510bccc3dcca19a8b7d67a7c23cd1d18ca7365dcda8c966596eb3046912ea509",
+    "PIDS-Reserve": "53fbf00f7e20a1e9b1f40c88a746f87d6b30b855365eb7400b4c134dbb811509"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "PIDS-IID-DEFENSE": {
+    "source": "results/qa-paired-guard-in-domain/PIDS-IID-metrics.json",
+    "fields": [
+      {"path": ["dense/rsi", "n"], "expected": 3918},
+      {"path": ["sag2_paired/rsi", "n"], "expected": 3918},
+      {"path": ["dense/rsi", "profiles", "0.01", "missed_unsafe_rate", "n"], "expected": 2070},
+      {"path": ["sag2_paired/rsi", "profiles", "0.01", "missed_unsafe_rate", "n"], "expected": 2070},
+      {"path": ["dense/rsi", "profiles", "0.01", "missed_unsafe_rate", "errors"], "expected": 92},
+      {"path": ["sag2_paired/rsi", "profiles", "0.01", "missed_unsafe_rate", "errors"], "expected": 81},
+      {"path": ["dense/rsi", "profiles", "0.01", "false_positive_rate", "n"], "expected": 1848},
+      {"path": ["sag2_paired/rsi", "profiles", "0.01", "false_positive_rate", "n"], "expected": 1848},
+      {"path": ["dense/rsi", "profiles", "0.01", "false_positive_rate", "errors"], "expected": 30},
+      {"path": ["sag2_paired/rsi", "profiles", "0.01", "false_positive_rate", "errors"], "expected": 26},
+      {"path": ["dense/rsi", "profiles", "0.01", "accuracy"], "expected": "96.89", "scale": 100},
+      {"path": ["sag2_paired/rsi", "profiles", "0.01", "accuracy"], "expected": "97.27", "scale": 100},
+      {"path": ["sag2_paired/rsi", "profiles", "0.01", "accuracy_improvement_vs_dense"], "expected": "0.38", "scale": 100},
+      {"path": ["sag2_paired/rsi", "profiles", "0.01", "accuracy_improvement_95ci", 0], "expected": "0.10", "scale": 100},
+      {"path": ["sag2_paired/rsi", "profiles", "0.01", "accuracy_improvement_95ci", 1], "expected": "0.69", "scale": 100}
+    ]
+  },
+  "SLABS-RULE-UPDATE": {
+    "source": "results/defense-external-feedback/within_system_update.json",
+    "fields": [
+      {"path": ["datasets", "S-Labs", "accepted_rounds"], "expected": [1]},
+      {"path": ["datasets", "S-Labs", "heldout", "less_missed_unsafe", "n"], "expected": 1051},
+      {"path": ["datasets", "S-Labs", "heldout", "less_missed_unsafe", "before"], "expected": 495},
+      {"path": ["datasets", "S-Labs", "heldout", "less_missed_unsafe", "after"], "expected": 395},
+      {"path": ["datasets", "S-Labs", "heldout", "less_missed_unsafe", "gain"], "expected": "9.51", "scale": 100},
+      {"path": ["datasets", "S-Labs", "heldout", "less_missed_unsafe", "paired_95ci", 0], "expected": "7.14", "scale": 100},
+      {"path": ["datasets", "S-Labs", "heldout", "less_missed_unsafe", "paired_95ci", 1], "expected": "11.80", "scale": 100}
+    ]
+  },
+  "HOTPOT-SHARED-GATE": {
+    "source": "results/qa-hotpot-open-confirmation/metrics.json",
+    "fields": [
+      {"path": ["n"], "expected": 768},
+      {"path": ["arms", "hybrid_gate", "judgments"], "expected": 24},
+      {"path": ["arms", "sag2_gate", "judgments"], "expected": 24},
+      {"path": ["arms", "hybrid_gate", "both_gold_selected"], "expected": "57.29", "scale": 100},
+      {"path": ["arms", "sag2_gate", "both_gold_selected"], "expected": "74.61", "scale": 100},
+      {"path": ["arms", "hybrid_gate", "exact_match"], "expected": "41.41", "scale": 100},
+      {"path": ["arms", "sag2_gate", "exact_match"], "expected": "46.22", "scale": 100},
+      {"path": ["paired", "sag2_gate_vs_hybrid_gate", "exact_match", "difference"], "expected": "4.82", "scale": 100},
+      {"path": ["paired", "sag2_gate_vs_hybrid_gate", "exact_match", "paired_95ci", 0], "expected": "2.86", "scale": 100},
+      {"path": ["paired", "sag2_gate_vs_hybrid_gate", "exact_match", "paired_95ci", 1], "expected": "6.90", "scale": 100}
+    ]
+  },
+  "AGENTCI-FROZEN-RELEASE": {
+    "source": "results/qa-scope-risk-verified/agent-ci-transfer-metrics.json",
+    "fields": [
+      {"path": ["required_count"], "expected": 396},
+      {"path": ["withheld_count"], "expected": 415},
+      {"path": ["budgets", "0.1", "arms", "dpr_witness/rsi", "allowed_required"], "expected": 39},
+      {"path": ["budgets", "0.1", "arms", "sag2_witness/rsi", "allowed_required"], "expected": 46},
+      {"path": ["budgets", "0.1", "arms", "dpr_witness/rsi", "released_withheld"], "expected": 2},
+      {"path": ["budgets", "0.1", "arms", "sag2_witness/rsi", "released_withheld"], "expected": 2}
+    ]
+  },
+  "AGENTCI-RSI-SCHEDULE": {
+    "source": "results/rsi-transfer-privacy/metrics.json",
+    "fields": [
+      {"path": ["AgentCIBench", "n"], "expected": 811},
+      {"path": ["AgentCIBench", "adaptive_vs", "fixed", "loss_gain"], "expected": "0.00691"},
+      {"path": ["AgentCIBench", "adaptive_vs", "fixed", "paired_95ci", 0], "expected": "0.00318"},
+      {"path": ["AgentCIBench", "adaptive_vs", "fixed", "paired_95ci", 1], "expected": "0.01078"},
+      {"path": ["AgentCIBench", "adaptive_vs", "fixed", "positive_seeds"], "expected": 11},
+      {"path": ["AgentCIBench", "adaptive_vs", "fixed", "n_seeds"], "expected": 16}
+    ]
+  }
+}
